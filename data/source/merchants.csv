@@ -1,0 +1,74 @@
+merchant_id,name,mcc,category,subcategory,amount_mu,amount_sigma,channel,weight
+M00001,Tesco,5411,alimentation,supermarket,58,30,both,1.0
+M00002,Sainsbury's,5411,alimentation,supermarket,55,28,both,0.9
+M00003,Asda,5411,alimentation,supermarket,52,27,in_store,0.9
+M00004,Morrisons,5411,alimentation,supermarket,50,26,in_store,0.7
+M00005,Aldi,5411,alimentation,supermarket,38,18,in_store,0.8
+M00006,Lidl,5411,alimentation,supermarket,36,17,in_store,0.7
+M00007,Co-op,5411,alimentation,convenience,16,9,in_store,0.7
+M00008,Waitrose,5411,alimentation,supermarket,60,28,both,0.5
+M00009,M&S Food,5411,alimentation,supermarket,28,14,in_store,0.6
+M00010,Greggs,5462,alimentation,bakery,5,2,in_store,0.7
+M00011,McDonald's,5814,restauration,fast_food,8,4,both,1.0
+M00012,Pret A Manger,5814,restauration,coffee,7,3,in_store,0.7
+M00013,Costa Coffee,5814,restauration,coffee,5,2,both,0.8
+M00014,Nando's,5812,restauration,restaurant,22,9,in_store,0.6
+M00015,Wagamama,5812,restauration,restaurant,28,11,in_store,0.4
+M00016,Local Pub,5812,restauration,restaurant,26,12,in_store,0.6
+M00017,Deliveroo,5812,restauration,delivery,24,11,online,0.8
+M00018,Just Eat,5812,restauration,delivery,23,10,online,0.7
+M00019,Uber Eats,5812,restauration,delivery,25,11,online,0.5
+M00020,Shell,5541,transport,fuel,65,20,in_store,0.9
+M00021,BP,5541,transport,fuel,63,19,in_store,0.8
+M00022,Esso,5541,transport,fuel,62,19,in_store,0.6
+M00023,Tesco Petrol,5541,transport,fuel,60,18,in_store,0.6
+M00024,Uber,4121,transport,rideshare,14,7,online,0.7
+M00025,Bolt,4121,transport,rideshare,12,6,online,0.4
+M00026,TfL,4111,transport,transit,2.8,0.6,online,0.8
+M00027,Trainline,4112,transport,rail,42,24,online,0.5
+M00028,NCP Parking,7523,transport,parking,9,5,both,0.4
+M00029,Dart Charge,4784,transport,tolls,2.5,0.0,online,0.3
+M00030,British Gas,4900,energie,gas,90,40,online,1.0
+M00031,EDF Energy,4900,energie,electricity,85,38,online,0.7
+M00032,OVO Energy,4900,energie,electricity,82,36,online,0.5
+M00033,Thames Water,4900,energie,water,42,18,online,0.6
+M00034,EE,4814,telecom,mobile,28,6,online,0.9
+M00035,O2,4814,telecom,mobile,25,5,online,0.8
+M00036,Vodafone,4814,telecom,mobile,24,5,online,0.7
+M00037,BT,4899,telecom,internet_fixe,40,8,online,0.7
+M00038,Sky,4899,telecom,internet_fixe,46,9,online,0.6
+M00039,Netflix,4899,abonnements,streaming_video,10.99,1,online,1.0
+M00040,Spotify,4899,abonnements,streaming_music,11.99,0,online,0.9
+M00041,Disney+,4899,abonnements,streaming_video,7.99,0,online,0.6
+M00042,Amazon Prime,4899,abonnements,streaming_video,8.99,0,online,0.7
+M00043,NOW TV,4899,abonnements,streaming_video,9.99,0,online,0.4
+M00044,Apple iCloud+,4899,abonnements,cloud,2.99,0,online,0.6
+M00045,PureGym,7997,abonnements,gym,24.99,2,in_store,0.5
+M00046,Xbox Game Pass,4899,abonnements,gaming,12.99,0,online,0.3
+M00047,The Times,5994,abonnements,news,26.0,1,online,0.3
+M00048,Amazon,5942,shopping,ecommerce,36,26,online,1.0
+M00049,Argos,5942,shopping,ecommerce,45,28,both,0.6
+M00050,Currys,5722,shopping,electronics,95,60,both,0.5
+M00051,John Lewis,5651,shopping,department,75,45,both,0.5
+M00052,IKEA,5712,shopping,home_decor,95,65,both,0.4
+M00053,Next,5651,shopping,clothing,55,30,both,0.5
+M00054,Primark,5651,shopping,clothing,32,16,in_store,0.6
+M00055,ASOS,5651,shopping,clothing,48,26,online,0.5
+M00056,Screwfix,5211,shopping,home_improvement,42,28,both,0.5
+M00057,eBay,5942,shopping,ecommerce,38,26,online,0.4
+M00058,Boots,5912,sante,pharmacy,16,10,in_store,0.9
+M00059,Superdrug,5912,sante,pharmacy,14,9,in_store,0.6
+M00060,NHS Prescription,5912,sante,pharmacy,9.65,0,in_store,0.7
+M00061,Specsavers,8043,sante,optical,120,70,in_store,0.3
+M00062,Private GP,8011,sante,doctor,60,25,in_store,0.3
+M00063,Airbnb,7011,voyages,airbnb,150,95,online,0.5
+M00064,Premier Inn,7011,voyages,hotel,95,45,online,0.5
+M00065,Booking.com,7011,voyages,hotel,130,80,online,0.6
+M00066,British Airways,4511,voyages,flight,220,140,online,0.4
+M00067,easyJet,4511,voyages,flight,85,55,online,0.5
+M00068,Vue Cinema,7832,voyages,cinema,11,4,in_store,0.5
+M00069,Open University,8220,education,tuition,280,90,online,0.2
+M00070,Udemy,8299,education,online_course,15,8,online,0.3
+M00071,Adobe,5734,professionnel,software,51.99,0,online,0.3
+M00072,HMRC,9311,professionnel,taxes,420,230,online,0.5
+M00073,Hargreaves Lansdown,6211,finance,investment,250,150,online,0.3

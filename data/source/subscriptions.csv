@@ -1,0 +1,679 @@
+subscription_id,customer_id,account_id,merchant_name,category,subcategory,amount,frequency_months,billing_day,start_date,end_date,status
+S00000001,C0000001,A00000001,Spotify,abonnements,streaming_music,11.99,1,6,2023-11-09,2025-03-04,churned
+S00000002,C0000001,A00000001,Aviva Home,logement,home_insurance,9.39,1,23,2024-02-28,,active
+S00000003,C0000001,A00000001,Thames Water,energie,water,32.62,3,13,2023-04-08,,active
+S00000004,C0000001,A00000001,Apple iCloud+,abonnements,cloud,2.99,1,13,2024-04-10,,active
+S00000005,C0000001,A00000001,Netflix,abonnements,streaming_video,12.72,1,15,2026-03-17,,active
+S00000006,C0000001,A00000001,EDF Energy,energie,electricity,38.29,1,13,2023-07-09,,active
+S00000007,C0000001,A00000001,British Gas,energie,gas,36.0,1,28,2023-05-05,,active
+S00000008,C0000001,A00000001,BT,telecom,internet_fixe,51.02,1,19,2023-02-05,2023-11-30,churned
+S00000009,C0000002,A00000005,Netflix,abonnements,streaming_video,12.45,1,12,2024-12-12,,active
+S00000010,C0000002,A00000005,O2,telecom,mobile,20.96,1,6,2025-05-17,,active
+S00000011,C0000002,A00000005,PureGym,abonnements,gym,25.12,1,7,2026-09-06,2027-03-05,churned
+S00000012,C0000002,A00000005,BT,telecom,internet_fixe,44.84,1,16,2025-08-26,,active
+S00000013,C0000002,A00000005,Spotify,abonnements,streaming_music,11.99,1,13,2023-06-19,,active
+S00000014,C0000002,A00000005,British Gas,energie,gas,36.0,1,2,2023-06-20,,active
+S00000015,C0000002,A00000005,Aviva Home,logement,home_insurance,10.24,1,14,2024-11-17,,active
+S00000016,C0000002,A00000005,EE,telecom,mobile,22.05,1,8,2025-11-05,,active
+S00000017,C0000003,A00000007,Netflix,abonnements,streaming_video,9.71,1,19,2024-10-23,,active
+S00000018,C0000003,A00000007,O2,telecom,mobile,19.71,1,19,2026-01-13,,active
+S00000019,C0000003,A00000007,Thames Water,energie,water,31.26,3,8,2025-11-30,,active
+S00000020,C0000003,A00000007,Apple iCloud+,abonnements,cloud,2.99,1,28,2025-07-20,,active
+S00000021,C0000003,A00000007,Spotify,abonnements,streaming_music,11.99,1,9,2023-07-08,,active
+S00000022,C0000003,A00000007,Vodafone,telecom,mobile,23.17,1,16,2024-01-18,,active
+S00000023,C0000003,A00000007,EDF Energy,energie,electricity,87.0,1,26,2025-08-23,,active
+S00000024,C0000004,A00000010,EE,telecom,mobile,38.26,1,2,2026-01-15,,active
+S00000025,C0000004,A00000010,Thames Water,energie,water,38.62,3,21,2023-11-26,,active
+S00000026,C0000004,A00000010,BT,telecom,internet_fixe,29.8,1,27,2024-02-29,,active
+S00000027,C0000004,A00000010,Spotify,abonnements,streaming_music,11.99,1,16,2024-12-03,,active
+S00000028,C0000004,A00000010,NOW TV,abonnements,streaming_video,9.99,1,18,2025-02-22,,active
+S00000029,C0000005,A00000012,Amazon Prime,abonnements,streaming_video,8.99,1,3,2025-10-14,2026-04-14,churned
+S00000030,C0000005,A00000012,Sky,telecom,internet_fixe,52.61,1,11,2023-05-04,2024-04-29,churned
+S00000031,C0000005,A00000012,Aviva Home,logement,home_insurance,13.49,1,26,2025-10-04,2026-05-01,churned
+S00000032,C0000005,A00000012,EE,telecom,mobile,25.17,1,25,2024-01-01,,active
+S00000033,C0000005,A00000012,Admiral Car,transport,car_insurance,50.32,1,24,2024-09-30,,active
+S00000034,C0000005,A00000012,Spotify,abonnements,streaming_music,11.99,1,16,2024-05-22,,active
+S00000035,C0000005,A00000012,Netflix,abonnements,streaming_video,11.9,1,10,2026-05-03,2026-11-03,churned
+S00000036,C0000005,A00000012,British Gas,energie,gas,84.75,1,16,2023-01-23,,active
+S00000037,C0000006,A00000014,British Gas,energie,gas,89.54,1,23,2025-12-18,,active
+S00000038,C0000006,A00000014,Amazon Prime,abonnements,streaming_video,8.99,1,17,2025-01-27,,active
+S00000039,C0000006,A00000014,Sky,telecom,internet_fixe,38.42,1,3,2026-02-28,2026-10-27,churned
+S00000040,C0000006,A00000014,Netflix,abonnements,streaming_video,11.95,1,17,2024-03-14,2025-02-28,churned
+S00000041,C0000006,A00000014,Adobe,professionnel,software,51.99,1,22,2025-07-18,,active
+S00000042,C0000006,A00000014,EE,telecom,mobile,42.6,1,10,2025-11-14,,active
+S00000043,C0000006,A00000014,Aviva Home,logement,home_insurance,18.73,1,16,2023-10-26,,active
+S00000044,C0000006,A00000014,EDF Energy,energie,electricity,121.14,1,10,2023-10-25,,active
+S00000045,C0000006,A00000014,Google Workspace,professionnel,software,10.0,1,10,2024-09-27,,active
+S00000046,C0000007,A00000017,O2,telecom,mobile,27.27,1,27,2023-10-15,,active
+S00000047,C0000007,A00000017,EDF Energy,energie,electricity,34.0,1,15,2026-08-27,,active
+S00000048,C0000007,A00000017,Bupa,sante,health_insurance,43.27,1,27,2026-07-10,,active
+S00000049,C0000007,A00000017,BT,telecom,internet_fixe,38.31,1,16,2024-08-18,2025-09-30,churned
+S00000050,C0000007,A00000017,British Gas,energie,gas,128.9,1,14,2025-05-01,2026-08-29,churned
+S00000051,C0000007,A00000017,Netflix,abonnements,streaming_video,10.24,1,18,2023-08-10,,active
+S00000052,C0000007,A00000017,EE,telecom,mobile,28.16,1,4,2024-10-12,2025-08-29,churned
+S00000053,C0000008,A00000018,British Gas,energie,gas,94.14,1,4,2023-03-02,,active
+S00000054,C0000008,A00000018,Sky,telecom,internet_fixe,39.56,1,10,2025-10-04,,active
+S00000055,C0000008,A00000018,Thames Water,energie,water,18.45,3,2,2024-04-28,,active
+S00000056,C0000008,A00000018,EE,telecom,mobile,29.05,1,25,2024-07-07,,active
+S00000057,C0000008,A00000018,Amazon Prime,abonnements,streaming_video,8.99,1,18,2024-03-25,,active
+S00000058,C0000008,A00000018,Aviva Home,logement,home_insurance,11.33,1,2,2023-03-26,,active
+S00000059,C0000009,A00000019,Netflix,abonnements,streaming_video,12.35,1,19,2026-01-23,,active
+S00000060,C0000009,A00000019,EDF Energy,energie,electricity,104.53,1,21,2023-06-12,,active
+S00000061,C0000009,A00000019,Aviva Home,logement,home_insurance,22.52,1,16,2023-01-05,,active
+S00000062,C0000009,A00000019,Amazon Prime,abonnements,streaming_video,8.99,1,28,2024-11-28,,active
+S00000063,C0000009,A00000019,British Gas,energie,gas,147.21,1,7,2026-08-28,,active
+S00000064,C0000009,A00000019,O2,telecom,mobile,27.51,1,15,2024-03-09,,active
+S00000065,C0000009,A00000019,Admiral Car,transport,car_insurance,67.29,1,10,2026-03-07,2026-09-16,churned
+S00000066,C0000009,A00000019,BT,telecom,internet_fixe,44.12,1,10,2024-12-29,,active
+S00000067,C0000010,A00000023,Apple iCloud+,abonnements,cloud,2.99,1,4,2025-03-24,2026-04-24,churned
+S00000068,C0000010,A00000023,Vodafone,telecom,mobile,17.29,1,22,2023-02-01,,active
+S00000069,C0000010,A00000023,Admiral Car,transport,car_insurance,53.57,1,11,2026-07-29,,active
+S00000070,C0000010,A00000023,BT,telecom,internet_fixe,47.31,1,23,2025-12-03,,active
+S00000071,C0000010,A00000023,O2,telecom,mobile,21.72,1,1,2025-10-12,,active
+S00000072,C0000010,A00000023,Spotify,abonnements,streaming_music,11.99,1,7,2025-01-16,2026-02-16,churned
+S00000073,C0000010,A00000023,Netflix,abonnements,streaming_video,11.43,1,5,2024-06-15,,active
+S00000074,C0000010,A00000023,Sky,telecom,internet_fixe,43.02,1,25,2024-01-10,,active
+S00000075,C0000010,A00000023,Bupa,sante,health_insurance,52.48,1,13,2024-03-13,,active
+S00000076,C0000010,A00000023,The Times,abonnements,news,25.79,1,28,2025-02-10,,active
+S00000077,C0000011,A00000027,British Gas,energie,gas,135.82,1,14,2025-04-01,2026-03-07,churned
+S00000078,C0000011,A00000027,Spotify,abonnements,streaming_music,11.99,1,4,2025-04-24,,active
+S00000079,C0000011,A00000027,EE,telecom,mobile,28.18,1,18,2024-12-06,,active
+S00000080,C0000011,A00000027,Apple iCloud+,abonnements,cloud,2.99,1,12,2024-03-28,,active
+S00000081,C0000011,A00000027,Vodafone,telecom,mobile,27.46,1,11,2024-02-14,,active
+S00000082,C0000011,A00000027,Amazon Prime,abonnements,streaming_video,8.99,1,19,2025-03-24,,active
+S00000083,C0000011,A00000027,Netflix,abonnements,streaming_video,10.32,1,17,2025-07-19,,active
+S00000084,C0000011,A00000027,EDF Energy,energie,electricity,34.0,1,8,2023-11-21,2024-08-12,churned
+S00000085,C0000012,A00000030,O2,telecom,mobile,18.64,1,12,2025-06-21,,active
+S00000086,C0000012,A00000030,British Gas,energie,gas,63.42,1,22,2024-07-03,,active
+S00000087,C0000012,A00000030,EDF Energy,energie,electricity,77.8,1,6,2025-04-05,2026-01-11,churned
+S00000088,C0000012,A00000030,BT,telecom,internet_fixe,47.5,1,14,2024-12-22,,active
+S00000089,C0000012,A00000030,Netflix,abonnements,streaming_video,9.16,1,18,2025-08-10,,active
+S00000090,C0000012,A00000030,Amazon Prime,abonnements,streaming_video,8.99,1,25,2024-03-28,,active
+S00000091,C0000012,A00000030,EE,telecom,mobile,32.12,1,17,2025-05-04,2026-08-18,churned
+S00000092,C0000012,A00000030,The Times,abonnements,news,25.05,1,18,2024-02-22,,active
+S00000093,C0000012,A00000030,Thames Water,energie,water,55.84,3,22,2025-10-13,,active
+S00000094,C0000012,A00000030,Aviva Home,logement,home_insurance,24.57,1,17,2023-10-01,,active
+S00000095,C0000013,A00000034,BT,telecom,internet_fixe,29.89,1,22,2023-05-26,2025-05-25,churned
+S00000096,C0000013,A00000034,EE,telecom,mobile,25.31,1,9,2025-05-27,,active
+S00000097,C0000013,A00000034,Apple iCloud+,abonnements,cloud,2.99,1,18,2025-12-26,2026-10-18,churned
+S00000098,C0000013,A00000034,Vodafone,telecom,mobile,22.4,1,10,2023-06-08,,active
+S00000099,C0000013,A00000034,Netflix,abonnements,streaming_video,11.56,1,17,2022-12-26,,active
+S00000100,C0000013,A00000034,Aviva Home,logement,home_insurance,23.37,1,2,2025-12-14,,active
+S00000101,C0000013,A00000034,Bupa,sante,health_insurance,47.86,1,23,2023-03-04,,active
+S00000102,C0000013,A00000034,Amazon Prime,abonnements,streaming_video,8.99,1,20,2023-10-27,,active
+S00000103,C0000013,A00000034,British Gas,energie,gas,37.1,1,9,2024-11-25,,active
+S00000104,C0000014,A00000036,BT,telecom,internet_fixe,32.4,1,17,2025-11-16,,active
+S00000105,C0000014,A00000036,EDF Energy,energie,electricity,43.21,1,15,2026-08-26,2027-02-22,churned
+S00000106,C0000014,A00000036,Apple iCloud+,abonnements,cloud,2.99,1,14,2024-09-22,,active
+S00000107,C0000014,A00000036,Amazon Prime,abonnements,streaming_video,8.99,1,1,2026-09-28,,active
+S00000108,C0000015,A00000039,Sky,telecom,internet_fixe,59.59,1,23,2026-07-15,,active
+S00000109,C0000015,A00000039,Vodafone,telecom,mobile,19.34,1,8,2025-07-21,2026-09-30,churned
+S00000110,C0000015,A00000039,Google Workspace,professionnel,software,10.0,1,26,2024-06-11,,active
+S00000111,C0000015,A00000039,EE,telecom,mobile,28.62,1,5,2024-12-19,,active
+S00000112,C0000015,A00000039,Admiral Car,transport,car_insurance,69.21,1,2,2024-07-27,,active
+S00000113,C0000015,A00000039,Spotify,abonnements,streaming_music,11.99,1,12,2025-09-26,,active
+S00000114,C0000016,A00000040,EE,telecom,mobile,28.49,1,9,2024-11-11,2025-05-13,churned
+S00000115,C0000016,A00000040,Spotify,abonnements,streaming_music,11.99,1,10,2026-02-14,,active
+S00000116,C0000016,A00000040,Apple iCloud+,abonnements,cloud,2.99,1,22,2024-10-11,,active
+S00000117,C0000016,A00000040,Aviva Home,logement,home_insurance,9.27,1,20,2024-11-21,,active
+S00000118,C0000016,A00000040,PureGym,abonnements,gym,26.33,1,15,2024-07-30,,active
+S00000119,C0000016,A00000040,BT,telecom,internet_fixe,44.76,1,20,2025-07-30,,active
+S00000120,C0000016,A00000040,Amazon Prime,abonnements,streaming_video,8.99,1,5,2023-02-02,,active
+S00000121,C0000016,A00000040,O2,telecom,mobile,27.97,1,15,2025-04-11,,active
+S00000122,C0000016,A00000040,British Gas,energie,gas,41.47,1,12,2022-12-19,,active
+S00000123,C0000017,A00000042,Aviva Home,logement,home_insurance,16.26,1,8,2025-01-12,,active
+S00000124,C0000017,A00000042,Admiral Car,transport,car_insurance,34.89,1,20,2024-05-23,,active
+S00000125,C0000017,A00000042,Xbox Game Pass,abonnements,gaming,12.99,1,2,2025-02-17,,active
+S00000126,C0000017,A00000042,O2,telecom,mobile,16.61,1,16,2024-03-07,,active
+S00000127,C0000018,A00000044,O2,telecom,mobile,28.11,1,8,2025-01-29,,active
+S00000128,C0000018,A00000044,Apple iCloud+,abonnements,cloud,2.99,1,24,2023-07-10,,active
+S00000129,C0000018,A00000044,EDF Energy,energie,electricity,34.0,1,9,2026-04-18,2026-10-21,churned
+S00000130,C0000018,A00000044,Spotify,abonnements,streaming_music,11.99,1,8,2026-09-29,,active
+S00000131,C0000018,A00000044,Netflix,abonnements,streaming_video,10.19,1,27,2026-04-17,,active
+S00000132,C0000019,A00000046,The Times,abonnements,news,24.59,1,28,2026-01-01,2026-09-09,churned
+S00000133,C0000019,A00000046,EE,telecom,mobile,20.58,1,4,2023-02-22,,active
+S00000134,C0000019,A00000046,Spotify,abonnements,streaming_music,11.99,1,12,2025-12-07,,active
+S00000135,C0000019,A00000046,O2,telecom,mobile,24.03,1,25,2025-04-04,,active
+S00000136,C0000019,A00000046,Amazon Prime,abonnements,streaming_video,8.99,1,2,2025-02-24,2026-08-02,churned
+S00000137,C0000019,A00000046,BT,telecom,internet_fixe,52.3,1,24,2024-01-30,,active
+S00000138,C0000020,A00000049,BT,telecom,internet_fixe,34.25,1,17,2025-06-04,,active
+S00000139,C0000020,A00000049,O2,telecom,mobile,21.0,1,18,2023-08-29,,active
+S00000140,C0000020,A00000049,EE,telecom,mobile,17.93,1,18,2025-04-05,,active
+S00000141,C0000021,A00000052,Vodafone,telecom,mobile,25.19,1,24,2025-12-31,,active
+S00000142,C0000021,A00000052,British Gas,energie,gas,108.98,1,26,2022-12-25,,active
+S00000143,C0000021,A00000052,EE,telecom,mobile,28.31,1,7,2023-01-18,,active
+S00000144,C0000021,A00000052,Disney+,abonnements,streaming_video,7.99,1,12,2026-06-30,,active
+S00000145,C0000021,A00000052,Admiral Car,transport,car_insurance,37.75,1,12,2024-10-12,,active
+S00000146,C0000021,A00000052,Sky,telecom,internet_fixe,50.27,1,21,2026-09-11,,active
+S00000147,C0000021,A00000052,O2,telecom,mobile,30.21,1,3,2025-03-11,,active
+S00000148,C0000021,A00000052,Apple iCloud+,abonnements,cloud,2.99,1,20,2026-03-16,,active
+S00000149,C0000022,A00000056,British Gas,energie,gas,60.69,1,2,2026-04-09,,active
+S00000150,C0000022,A00000056,BT,telecom,internet_fixe,45.24,1,28,2025-01-29,,active
+S00000151,C0000022,A00000056,Thames Water,energie,water,31.01,3,14,2023-03-30,2026-04-17,churned
+S00000152,C0000022,A00000056,Amazon Prime,abonnements,streaming_video,8.99,1,8,2026-02-25,2026-10-13,churned
+S00000153,C0000023,A00000059,Spotify,abonnements,streaming_music,11.99,1,19,2025-12-12,,active
+S00000154,C0000023,A00000059,Thames Water,energie,water,75.6,3,1,2023-08-30,,active
+S00000155,C0000023,A00000059,O2,telecom,mobile,20.53,1,13,2024-03-26,,active
+S00000156,C0000023,A00000059,BT,telecom,internet_fixe,56.93,1,7,2023-08-10,,active
+S00000157,C0000023,A00000059,Netflix,abonnements,streaming_video,11.05,1,27,2025-02-04,,active
+S00000158,C0000023,A00000059,EE,telecom,mobile,30.56,1,8,2026-10-01,,active
+S00000159,C0000023,A00000059,British Gas,energie,gas,43.82,1,12,2026-08-04,,active
+S00000160,C0000024,A00000061,British Gas,energie,gas,87.57,1,11,2024-05-07,,active
+S00000161,C0000024,A00000061,Netflix,abonnements,streaming_video,11.28,1,10,2026-02-19,2026-10-18,churned
+S00000162,C0000024,A00000061,Aviva Home,logement,home_insurance,17.68,1,1,2025-09-17,2026-04-20,churned
+S00000163,C0000024,A00000061,Amazon Prime,abonnements,streaming_video,8.99,1,3,2023-08-19,,active
+S00000164,C0000024,A00000061,Vodafone,telecom,mobile,20.3,1,19,2023-05-05,,active
+S00000165,C0000024,A00000061,BT,telecom,internet_fixe,37.48,1,26,2026-09-10,,active
+S00000166,C0000024,A00000061,EE,telecom,mobile,30.8,1,14,2026-03-04,,active
+S00000167,C0000025,A00000064,British Gas,energie,gas,146.39,1,20,2024-03-13,,active
+S00000168,C0000025,A00000064,EE,telecom,mobile,25.58,1,4,2026-03-08,,active
+S00000169,C0000025,A00000064,Thames Water,energie,water,46.39,3,23,2023-09-14,,active
+S00000170,C0000025,A00000064,Netflix,abonnements,streaming_video,11.06,1,4,2026-01-07,,active
+S00000171,C0000025,A00000064,O2,telecom,mobile,25.52,1,18,2023-04-17,2024-05-23,churned
+S00000172,C0000025,A00000064,BT,telecom,internet_fixe,43.05,1,8,2026-09-10,,active
+S00000173,C0000025,A00000064,Bupa,sante,health_insurance,55.19,1,13,2024-07-12,,active
+S00000174,C0000026,A00000071,Google Workspace,professionnel,software,10.0,1,3,2026-01-03,,active
+S00000175,C0000026,A00000068,Admiral Car,transport,car_insurance,54.86,1,26,2024-04-10,,active
+S00000176,C0000026,A00000068,O2,telecom,mobile,26.84,1,23,2024-05-25,,active
+S00000177,C0000026,A00000068,Bupa,sante,health_insurance,81.9,1,21,2023-08-31,2026-01-08,churned
+S00000178,C0000026,A00000068,EE,telecom,mobile,21.19,1,20,2023-07-27,,active
+S00000179,C0000026,A00000068,Disney+,abonnements,streaming_video,7.99,1,24,2024-05-17,,active
+S00000180,C0000026,A00000068,EDF Energy,energie,electricity,62.76,1,20,2025-04-26,,active
+S00000181,C0000026,A00000068,Amazon Prime,abonnements,streaming_video,8.99,1,12,2026-06-25,,active
+S00000182,C0000026,A00000068,Thames Water,energie,water,34.94,3,18,2026-04-09,,active
+S00000183,C0000026,A00000068,Spotify,abonnements,streaming_music,11.99,1,7,2026-07-24,2027-01-20,churned
+S00000184,C0000026,A00000068,Vodafone,telecom,mobile,30.84,1,22,2023-02-13,,active
+S00000185,C0000027,A00000072,Aviva Home,logement,home_insurance,14.4,1,16,2023-01-26,,active
+S00000186,C0000027,A00000072,EDF Energy,energie,electricity,76.91,1,8,2023-10-02,,active
+S00000187,C0000027,A00000072,Netflix,abonnements,streaming_video,11.77,1,24,2025-03-14,,active
+S00000188,C0000027,A00000072,British Gas,energie,gas,91.06,1,1,2026-05-21,,active
+S00000189,C0000027,A00000072,EE,telecom,mobile,18.88,1,24,2025-09-17,,active
+S00000190,C0000028,A00000076,NOW TV,abonnements,streaming_video,9.99,1,11,2023-12-19,,active
+S00000191,C0000028,A00000076,PureGym,abonnements,gym,25.46,1,24,2024-12-28,,active
+S00000192,C0000028,A00000076,Spotify,abonnements,streaming_music,11.99,1,27,2024-01-15,,active
+S00000193,C0000028,A00000076,British Gas,energie,gas,85.41,1,12,2024-02-05,,active
+S00000194,C0000028,A00000076,Aviva Home,logement,home_insurance,19.0,1,26,2024-09-07,2025-07-09,churned
+S00000195,C0000029,A00000078,Aviva Home,logement,home_insurance,26.97,1,15,2023-08-03,,active
+S00000196,C0000029,A00000078,O2,telecom,mobile,25.48,1,19,2023-07-16,,active
+S00000197,C0000029,A00000078,Sky,telecom,internet_fixe,48.87,1,16,2024-02-10,,active
+S00000198,C0000029,A00000078,EE,telecom,mobile,29.66,1,25,2026-02-27,,active
+S00000199,C0000030,A00000080,Spotify,abonnements,streaming_music,11.99,1,27,2022-12-21,,active
+S00000200,C0000030,A00000080,Vodafone,telecom,mobile,36.16,1,26,2025-12-01,,active
+S00000201,C0000030,A00000080,BT,telecom,internet_fixe,44.12,1,26,2023-04-12,,active
+S00000202,C0000030,A00000080,Netflix,abonnements,streaming_video,11.67,1,3,2024-01-16,,active
+S00000203,C0000031,A00000082,Amazon Prime,abonnements,streaming_video,8.99,1,22,2023-04-19,,active
+S00000204,C0000031,A00000082,British Gas,energie,gas,87.2,1,8,2023-06-15,2025-04-01,churned
+S00000205,C0000031,A00000082,Aviva Home,logement,home_insurance,20.73,1,3,2023-08-14,,active
+S00000206,C0000031,A00000082,Xbox Game Pass,abonnements,gaming,12.99,1,3,2024-08-11,,active
+S00000207,C0000031,A00000082,Nursery,famille,garde_enfant,398.14,1,10,2024-12-24,2026-12-04,active
+S00000208,C0000032,A00000084,EE,telecom,mobile,28.9,1,3,2023-10-28,,active
+S00000209,C0000032,A00000084,Spotify,abonnements,streaming_music,11.99,1,19,2026-08-04,,active
+S00000210,C0000032,A00000084,Aviva Home,logement,home_insurance,18.93,1,3,2023-03-01,,active
+S00000211,C0000032,A00000084,The Times,abonnements,news,27.03,1,6,2026-01-31,,active
+S00000212,C0000032,A00000084,British Gas,energie,gas,36.0,1,3,2023-07-01,,active
+S00000213,C0000032,A00000084,BT,telecom,internet_fixe,47.2,1,12,2025-04-15,,active
+S00000214,C0000033,A00000087,Admiral Car,transport,car_insurance,50.6,1,17,2024-07-04,,active
+S00000215,C0000033,A00000087,Thames Water,energie,water,16.8,3,5,2026-03-09,,active
+S00000216,C0000033,A00000087,Aviva Home,logement,home_insurance,13.06,1,7,2023-02-27,,active
+S00000217,C0000033,A00000087,EE,telecom,mobile,28.51,1,11,2024-11-22,,active
+S00000218,C0000033,A00000087,Vodafone,telecom,mobile,22.05,1,25,2024-03-18,,active
+S00000219,C0000033,A00000087,BT,telecom,internet_fixe,48.88,1,22,2025-11-23,,active
+S00000220,C0000034,A00000088,Thames Water,energie,water,68.41,3,7,2024-03-22,,active
+S00000221,C0000034,A00000088,O2,telecom,mobile,20.24,1,28,2024-10-16,,active
+S00000222,C0000034,A00000088,Bupa,sante,health_insurance,70.0,1,16,2026-08-21,,active
+S00000223,C0000034,A00000088,EE,telecom,mobile,32.0,1,8,2026-09-30,,active
+S00000224,C0000034,A00000088,Netflix,abonnements,streaming_video,9.87,1,4,2026-02-07,,active
+S00000225,C0000034,A00000088,Google Workspace,professionnel,software,10.0,1,1,2026-08-27,,active
+S00000226,C0000034,A00000088,Aviva Home,logement,home_insurance,25.21,1,6,2025-01-02,,active
+S00000227,C0000034,A00000088,British Gas,energie,gas,111.7,1,6,2025-05-22,2025-12-28,churned
+S00000228,C0000034,A00000088,Vodafone,telecom,mobile,25.11,1,9,2023-03-14,2024-04-05,churned
+S00000229,C0000035,A00000093,Sky,telecom,internet_fixe,35.03,1,11,2025-07-31,,active
+S00000230,C0000035,A00000093,BT,telecom,internet_fixe,50.5,1,13,2025-10-10,,active
+S00000231,C0000035,A00000093,NOW TV,abonnements,streaming_video,9.99,1,11,2025-03-28,,active
+S00000232,C0000035,A00000093,Apple iCloud+,abonnements,cloud,2.99,1,26,2025-04-13,,active
+S00000233,C0000035,A00000093,The Times,abonnements,news,25.07,1,10,2026-01-23,2026-08-31,churned
+S00000234,C0000035,A00000093,EE,telecom,mobile,17.65,1,7,2023-11-19,,active
+S00000235,C0000036,A00000097,Sky,telecom,internet_fixe,39.9,1,21,2025-12-07,,active
+S00000236,C0000036,A00000097,EE,telecom,mobile,27.62,1,14,2024-01-12,,active
+S00000237,C0000036,A00000097,Aviva Home,logement,home_insurance,19.99,1,28,2025-01-06,,active
+S00000238,C0000036,A00000097,The Times,abonnements,news,25.38,1,16,2025-12-06,,active
+S00000239,C0000036,A00000097,Disney+,abonnements,streaming_video,7.99,1,20,2023-06-03,,active
+S00000240,C0000036,A00000097,EDF Energy,energie,electricity,96.99,1,16,2023-10-25,,active
+S00000241,C0000036,A00000099,Google Workspace,professionnel,software,10.0,1,6,2026-05-15,,active
+S00000242,C0000036,A00000099,Adobe,professionnel,software,51.99,1,10,2023-03-21,,active
+S00000243,C0000036,A00000097,Amazon Prime,abonnements,streaming_video,8.99,1,22,2024-03-05,,active
+S00000244,C0000036,A00000097,O2,telecom,mobile,13.46,1,18,2023-01-31,,active
+S00000245,C0000036,A00000097,BT,telecom,internet_fixe,25.08,1,13,2023-12-23,,active
+S00000246,C0000036,A00000097,British Gas,energie,gas,95.75,1,11,2025-10-27,,active
+S00000247,C0000037,A00000100,Thames Water,energie,water,44.55,3,26,2024-10-29,,active
+S00000248,C0000037,A00000100,EE,telecom,mobile,33.8,1,25,2023-11-25,,active
+S00000249,C0000037,A00000100,Netflix,abonnements,streaming_video,11.97,1,1,2024-12-01,,active
+S00000250,C0000038,A00000103,Spotify,abonnements,streaming_music,11.99,1,11,2026-03-15,,active
+S00000251,C0000038,A00000103,Netflix,abonnements,streaming_video,11.51,1,12,2023-05-11,,active
+S00000252,C0000038,A00000103,Vodafone,telecom,mobile,23.75,1,24,2023-03-02,,active
+S00000253,C0000038,A00000103,EE,telecom,mobile,28.51,1,24,2025-05-21,,active
+S00000254,C0000039,A00000105,British Gas,energie,gas,129.41,1,1,2026-06-10,2026-12-07,churned
+S00000255,C0000039,A00000105,Disney+,abonnements,streaming_video,7.99,1,10,2025-03-14,,active
+S00000256,C0000039,A00000105,Spotify,abonnements,streaming_music,11.99,1,4,2025-09-01,,active
+S00000257,C0000039,A00000105,EDF Energy,energie,electricity,42.24,1,14,2026-09-28,,active
+S00000258,C0000039,A00000105,The Times,abonnements,news,25.81,1,26,2026-06-25,,active
+S00000259,C0000039,A00000105,EE,telecom,mobile,18.47,1,23,2025-12-18,,active
+S00000260,C0000039,A00000105,Netflix,abonnements,streaming_video,11.14,1,13,2023-12-03,,active
+S00000261,C0000039,A00000105,Admiral Car,transport,car_insurance,33.37,1,1,2025-10-04,,active
+S00000262,C0000040,A00000109,O2,telecom,mobile,22.86,1,8,2025-02-14,,active
+S00000263,C0000040,A00000109,Spotify,abonnements,streaming_music,11.99,1,2,2024-01-08,,active
+S00000264,C0000040,A00000109,Xbox Game Pass,abonnements,gaming,12.99,1,11,2024-07-26,,active
+S00000265,C0000040,A00000109,Amazon Prime,abonnements,streaming_video,8.99,1,4,2025-03-08,,active
+S00000266,C0000040,A00000109,Thames Water,energie,water,26.22,3,24,2022-12-13,,active
+S00000267,C0000040,A00000109,Disney+,abonnements,streaming_video,7.99,1,19,2025-05-20,,active
+S00000268,C0000041,A00000111,EDF Energy,energie,electricity,81.82,1,27,2023-10-03,,active
+S00000269,C0000041,A00000111,O2,telecom,mobile,24.31,1,9,2023-05-13,,active
+S00000270,C0000041,A00000111,Sky,telecom,internet_fixe,42.47,1,7,2024-07-10,,active
+S00000271,C0000041,A00000111,Aviva Home,logement,home_insurance,16.36,1,5,2025-10-22,,active
+S00000272,C0000042,A00000113,Spotify,abonnements,streaming_music,11.99,1,14,2025-10-26,,active
+S00000273,C0000042,A00000113,Sky,telecom,internet_fixe,46.8,1,23,2025-10-13,2026-09-22,churned
+S00000274,C0000042,A00000113,EE,telecom,mobile,29.64,1,20,2023-10-05,,active
+S00000275,C0000042,A00000113,PureGym,abonnements,gym,26.57,1,16,2024-08-23,,active
+S00000276,C0000042,A00000113,Vodafone,telecom,mobile,22.4,1,3,2024-03-01,,active
+S00000277,C0000042,A00000113,British Gas,energie,gas,121.95,1,4,2023-07-29,,active
+S00000278,C0000043,A00000115,EE,telecom,mobile,34.32,1,20,2023-09-14,,active
+S00000279,C0000043,A00000115,Aviva Home,logement,home_insurance,19.72,1,28,2023-07-19,,active
+S00000280,C0000043,A00000115,Disney+,abonnements,streaming_video,7.99,1,19,2024-11-23,,active
+S00000281,C0000043,A00000115,British Gas,energie,gas,79.24,1,26,2023-07-01,,active
+S00000282,C0000043,A00000115,Sky,telecom,internet_fixe,34.21,1,22,2024-12-05,,active
+S00000283,C0000044,A00000117,Aviva Home,logement,home_insurance,25.22,1,3,2026-09-18,2027-03-17,churned
+S00000284,C0000044,A00000117,EE,telecom,mobile,12.19,1,26,2025-08-09,,active
+S00000285,C0000044,A00000117,Disney+,abonnements,streaming_video,7.99,1,14,2023-05-10,,active
+S00000286,C0000044,A00000117,EDF Energy,energie,electricity,34.0,1,2,2024-07-05,,active
+S00000287,C0000044,A00000117,O2,telecom,mobile,25.83,1,26,2026-09-28,,active
+S00000288,C0000045,A00000120,Admiral Car,transport,car_insurance,55.44,1,15,2025-11-16,,active
+S00000289,C0000045,A00000120,Amazon Prime,abonnements,streaming_video,8.99,1,9,2024-06-27,,active
+S00000290,C0000045,A00000120,EDF Energy,energie,electricity,52.4,1,27,2024-12-28,,active
+S00000291,C0000045,A00000120,BT,telecom,internet_fixe,43.39,1,2,2025-12-08,,active
+S00000292,C0000045,A00000120,Aviva Home,logement,home_insurance,16.98,1,8,2023-12-31,,active
+S00000293,C0000045,A00000120,Adobe,professionnel,software,51.99,1,26,2026-05-24,,active
+S00000294,C0000045,A00000120,Bupa,sante,health_insurance,34.76,1,20,2026-07-31,,active
+S00000295,C0000045,A00000120,British Gas,energie,gas,101.49,1,10,2023-12-22,,active
+S00000296,C0000045,A00000120,EE,telecom,mobile,29.98,1,18,2023-03-29,,active
+S00000297,C0000045,A00000120,O2,telecom,mobile,28.85,1,16,2025-06-26,,active
+S00000298,C0000045,A00000120,Sky,telecom,internet_fixe,46.94,1,21,2023-08-26,,active
+S00000299,C0000046,A00000124,British Gas,energie,gas,152.21,1,5,2025-10-24,,active
+S00000300,C0000046,A00000124,EE,telecom,mobile,36.42,1,13,2025-01-26,,active
+S00000301,C0000046,A00000124,Aviva Home,logement,home_insurance,15.64,1,27,2025-05-13,,active
+S00000302,C0000046,A00000124,Thames Water,energie,water,48.87,3,23,2023-08-20,,active
+S00000303,C0000047,A00000125,EE,telecom,mobile,21.93,1,13,2026-03-31,,active
+S00000304,C0000047,A00000125,BT,telecom,internet_fixe,38.24,1,2,2026-06-21,,active
+S00000305,C0000047,A00000125,British Gas,energie,gas,97.0,1,5,2022-12-29,,active
+S00000306,C0000047,A00000125,Spotify,abonnements,streaming_music,11.99,1,13,2024-03-29,,active
+S00000307,C0000047,A00000125,Amazon Prime,abonnements,streaming_video,8.99,1,6,2025-10-20,,active
+S00000308,C0000047,A00000125,Aviva Home,logement,home_insurance,26.04,1,12,2025-10-16,,active
+S00000309,C0000047,A00000125,Disney+,abonnements,streaming_video,7.99,1,11,2026-01-29,,active
+S00000310,C0000047,A00000125,Admiral Car,transport,car_insurance,66.05,1,20,2026-04-21,,active
+S00000311,C0000047,A00000125,Sky,telecom,internet_fixe,47.78,1,4,2025-06-12,2026-03-09,churned
+S00000312,C0000048,A00000129,BT,telecom,internet_fixe,29.88,1,16,2026-05-19,,active
+S00000313,C0000048,A00000129,Admiral Car,transport,car_insurance,35.43,1,19,2026-07-30,,active
+S00000314,C0000048,A00000129,Netflix,abonnements,streaming_video,11.53,1,20,2026-03-25,,active
+S00000315,C0000048,A00000129,EE,telecom,mobile,31.04,1,25,2025-06-09,,active
+S00000316,C0000048,A00000129,British Gas,energie,gas,116.76,1,9,2024-09-30,,active
+S00000317,C0000048,A00000129,O2,telecom,mobile,24.59,1,20,2026-03-02,2026-10-24,churned
+S00000318,C0000049,A00000131,Amazon Prime,abonnements,streaming_video,8.99,1,12,2025-05-06,,active
+S00000319,C0000049,A00000131,Thames Water,energie,water,36.55,3,16,2025-01-10,,active
+S00000320,C0000049,A00000131,EE,telecom,mobile,15.54,1,3,2023-08-30,,active
+S00000321,C0000049,A00000131,Sky,telecom,internet_fixe,50.46,1,11,2023-12-08,,active
+S00000322,C0000049,A00000131,British Gas,energie,gas,125.99,1,16,2024-04-13,,active
+S00000323,C0000049,A00000131,BT,telecom,internet_fixe,44.88,1,1,2026-05-11,,active
+S00000324,C0000049,A00000131,EDF Energy,energie,electricity,153.0,1,4,2026-03-03,,active
+S00000325,C0000049,A00000131,Netflix,abonnements,streaming_video,10.65,1,28,2026-09-09,,active
+S00000326,C0000049,A00000131,Spotify,abonnements,streaming_music,11.99,1,25,2023-12-29,,active
+S00000327,C0000050,A00000133,BT,telecom,internet_fixe,45.16,1,5,2024-05-25,,active
+S00000328,C0000050,A00000133,Spotify,abonnements,streaming_music,11.99,1,20,2023-01-15,,active
+S00000329,C0000050,A00000133,Admiral Car,transport,car_insurance,42.96,1,14,2025-07-26,,active
+S00000330,C0000050,A00000133,Netflix,abonnements,streaming_video,10.75,1,7,2023-09-10,,active
+S00000331,C0000050,A00000133,O2,telecom,mobile,33.73,1,25,2024-09-24,,active
+S00000332,C0000050,A00000133,NOW TV,abonnements,streaming_video,9.99,1,22,2024-01-18,2025-08-14,churned
+S00000333,C0000051,A00000136,PureGym,abonnements,gym,25.91,1,9,2023-05-26,,active
+S00000334,C0000051,A00000136,BT,telecom,internet_fixe,45.28,1,21,2025-06-10,,active
+S00000335,C0000051,A00000136,Aviva Home,logement,home_insurance,7.2,1,12,2025-05-13,,active
+S00000336,C0000051,A00000136,Sky,telecom,internet_fixe,57.97,1,27,2024-05-24,,active
+S00000337,C0000051,A00000136,Amazon Prime,abonnements,streaming_video,8.99,1,5,2023-08-24,,active
+S00000338,C0000051,A00000136,EDF Energy,energie,electricity,48.88,1,19,2024-04-04,2026-10-21,churned
+S00000339,C0000051,A00000136,NOW TV,abonnements,streaming_video,9.99,1,24,2023-07-13,,active
+S00000340,C0000052,A00000140,The Times,abonnements,news,25.53,1,24,2024-12-27,,active
+S00000341,C0000052,A00000140,BT,telecom,internet_fixe,58.62,1,6,2025-06-08,,active
+S00000342,C0000052,A00000140,Vodafone,telecom,mobile,26.29,1,12,2023-09-27,,active
+S00000343,C0000052,A00000140,EE,telecom,mobile,28.71,1,16,2026-06-18,2026-12-15,churned
+S00000344,C0000052,A00000140,Aviva Home,logement,home_insurance,20.13,1,23,2025-05-28,2026-02-21,churned
+S00000345,C0000052,A00000140,Spotify,abonnements,streaming_music,11.99,1,8,2024-12-09,,active
+S00000346,C0000052,A00000140,Netflix,abonnements,streaming_video,11.46,1,7,2024-03-20,,active
+S00000347,C0000052,A00000140,Thames Water,energie,water,48.87,3,2,2025-10-12,,active
+S00000348,C0000052,A00000140,Bupa,sante,health_insurance,40.45,1,24,2023-10-23,,active
+S00000349,C0000052,A00000140,British Gas,energie,gas,87.3,1,5,2024-01-25,,active
+S00000350,C0000053,A00000144,Spotify,abonnements,streaming_music,11.99,1,18,2024-03-25,,active
+S00000351,C0000053,A00000144,Amazon Prime,abonnements,streaming_video,8.99,1,25,2023-10-29,,active
+S00000352,C0000053,A00000144,EE,telecom,mobile,47.48,1,23,2024-11-11,,active
+S00000353,C0000053,A00000144,PureGym,abonnements,gym,23.87,1,18,2024-09-01,,active
+S00000354,C0000053,A00000144,Aviva Home,logement,home_insurance,17.65,1,24,2023-07-16,,active
+S00000355,C0000053,A00000144,Netflix,abonnements,streaming_video,12.01,1,7,2025-11-23,,active
+S00000356,C0000054,A00000146,Apple iCloud+,abonnements,cloud,2.99,1,27,2026-07-27,,active
+S00000357,C0000054,A00000146,Spotify,abonnements,streaming_music,11.99,1,19,2024-03-22,,active
+S00000358,C0000054,A00000146,Netflix,abonnements,streaming_video,11.74,1,24,2024-12-26,,active
+S00000359,C0000054,A00000146,Admiral Car,transport,car_insurance,35.64,1,26,2023-09-01,,active
+S00000360,C0000055,A00000150,O2,telecom,mobile,22.91,1,23,2023-01-13,,active
+S00000361,C0000055,A00000150,Thames Water,energie,water,46.27,3,1,2024-05-15,,active
+S00000362,C0000055,A00000150,EE,telecom,mobile,19.31,1,12,2024-04-27,,active
+S00000363,C0000056,A00000152,Netflix,abonnements,streaming_video,11.95,1,23,2023-01-07,,active
+S00000364,C0000056,A00000152,Spotify,abonnements,streaming_music,11.99,1,14,2024-04-01,,active
+S00000365,C0000056,A00000152,Vodafone,telecom,mobile,23.15,1,10,2025-11-30,,active
+S00000366,C0000056,A00000152,Amazon Prime,abonnements,streaming_video,8.99,1,12,2023-02-03,2026-06-14,churned
+S00000367,C0000056,A00000152,Aviva Home,logement,home_insurance,12.9,1,1,2023-01-11,,active
+S00000368,C0000056,A00000152,Disney+,abonnements,streaming_video,7.99,1,6,2025-12-10,,active
+S00000369,C0000056,A00000152,Admiral Car,transport,car_insurance,37.46,1,23,2023-03-26,,active
+S00000370,C0000057,A00000156,British Gas,energie,gas,57.07,1,7,2025-09-25,2026-03-28,churned
+S00000371,C0000057,A00000156,O2,telecom,mobile,20.01,1,1,2024-09-09,,active
+S00000372,C0000057,A00000156,Sky,telecom,internet_fixe,62.77,1,17,2026-06-23,2026-12-20,churned
+S00000373,C0000057,A00000156,Apple iCloud+,abonnements,cloud,2.99,1,12,2023-02-09,,active
+S00000374,C0000057,A00000156,Aviva Home,logement,home_insurance,27.9,1,6,2023-04-01,,active
+S00000375,C0000058,A00000160,Thames Water,energie,water,48.21,3,24,2023-05-22,,active
+S00000376,C0000058,A00000160,Vodafone,telecom,mobile,21.25,1,14,2025-08-03,,active
+S00000377,C0000058,A00000160,Amazon Prime,abonnements,streaming_video,8.99,1,5,2025-01-06,,active
+S00000378,C0000058,A00000160,EDF Energy,energie,electricity,84.39,1,14,2024-08-24,,active
+S00000379,C0000058,A00000160,EE,telecom,mobile,22.34,1,5,2026-08-02,,active
+S00000380,C0000059,A00000162,PureGym,abonnements,gym,27.28,1,14,2024-12-22,,active
+S00000381,C0000059,A00000162,O2,telecom,mobile,20.06,1,19,2026-01-25,,active
+S00000382,C0000059,A00000162,Vodafone,telecom,mobile,30.64,1,3,2024-05-18,,active
+S00000383,C0000059,A00000162,British Gas,energie,gas,100.38,1,1,2023-03-15,,active
+S00000384,C0000059,A00000162,Admiral Car,transport,car_insurance,46.96,1,20,2024-08-10,,active
+S00000385,C0000059,A00000162,Netflix,abonnements,streaming_video,11.37,1,14,2024-12-04,,active
+S00000386,C0000059,A00000162,Aviva Home,logement,home_insurance,18.95,1,17,2026-06-12,,active
+S00000387,C0000059,A00000162,Spotify,abonnements,streaming_music,11.99,1,18,2025-02-06,2025-09-21,churned
+S00000388,C0000060,A00000166,Thames Water,energie,water,48.21,3,26,2023-12-24,2026-02-26,churned
+S00000389,C0000060,A00000166,Vodafone,telecom,mobile,21.9,1,21,2023-10-12,,active
+S00000390,C0000060,A00000166,EE,telecom,mobile,29.84,1,6,2023-01-18,,active
+S00000391,C0000060,A00000166,Admiral Car,transport,car_insurance,71.97,1,7,2024-10-17,,active
+S00000392,C0000060,A00000166,Spotify,abonnements,streaming_music,11.99,1,24,2023-08-25,,active
+S00000393,C0000060,A00000166,EDF Energy,energie,electricity,112.73,1,12,2024-10-12,,active
+S00000394,C0000061,A00000170,Spotify,abonnements,streaming_music,11.99,1,27,2023-05-10,,active
+S00000395,C0000061,A00000170,EDF Energy,energie,electricity,91.65,1,21,2025-03-25,,active
+S00000396,C0000061,A00000170,Vodafone,telecom,mobile,18.12,1,3,2023-10-01,,active
+S00000397,C0000061,A00000170,Bupa,sante,health_insurance,27.82,1,19,2023-04-30,,active
+S00000398,C0000062,A00000173,Aviva Home,logement,home_insurance,25.16,1,25,2024-05-20,,active
+S00000399,C0000062,A00000173,Disney+,abonnements,streaming_video,7.99,1,16,2023-09-12,,active
+S00000400,C0000062,A00000173,Amazon Prime,abonnements,streaming_video,8.99,1,15,2023-11-07,,active
+S00000401,C0000062,A00000173,Netflix,abonnements,streaming_video,12.88,1,28,2026-06-21,,active
+S00000402,C0000062,A00000173,Spotify,abonnements,streaming_music,11.99,1,14,2024-09-29,2026-09-03,churned
+S00000403,C0000062,A00000173,BT,telecom,internet_fixe,38.76,1,26,2026-07-22,2027-01-19,churned
+S00000404,C0000063,A00000176,BT,telecom,internet_fixe,43.29,1,9,2026-04-02,,active
+S00000405,C0000063,A00000176,Amazon Prime,abonnements,streaming_video,8.99,1,8,2024-12-26,,active
+S00000406,C0000064,A00000180,Vodafone,telecom,mobile,24.31,1,20,2023-09-14,,active
+S00000407,C0000064,A00000180,British Gas,energie,gas,121.25,1,11,2025-04-10,,active
+S00000408,C0000064,A00000180,Aviva Home,logement,home_insurance,22.43,1,15,2023-07-02,,active
+S00000409,C0000064,A00000180,EDF Energy,energie,electricity,132.89,1,18,2023-08-06,,active
+S00000410,C0000064,A00000180,Admiral Car,transport,car_insurance,38.86,1,17,2024-05-31,2025-06-14,churned
+S00000411,C0000064,A00000180,BT,telecom,internet_fixe,36.6,1,27,2024-04-30,,active
+S00000412,C0000064,A00000180,NOW TV,abonnements,streaming_video,9.99,1,5,2024-08-04,,active
+S00000413,C0000064,A00000180,EE,telecom,mobile,33.08,1,11,2023-12-22,,active
+S00000414,C0000064,A00000180,Apple iCloud+,abonnements,cloud,2.99,1,20,2026-06-19,,active
+S00000415,C0000064,A00000180,Sky,telecom,internet_fixe,42.13,1,28,2023-11-14,,active
+S00000416,C0000064,A00000180,Spotify,abonnements,streaming_music,11.99,1,15,2024-02-18,,active
+S00000417,C0000065,A00000185,British Gas,energie,gas,142.99,1,24,2025-01-21,,active
+S00000418,C0000065,A00000185,EDF Energy,energie,electricity,97.32,1,19,2023-03-01,,active
+S00000419,C0000065,A00000185,Amazon Prime,abonnements,streaming_video,8.99,1,24,2025-05-04,,active
+S00000420,C0000065,A00000185,Spotify,abonnements,streaming_music,11.99,1,9,2024-03-28,,active
+S00000421,C0000065,A00000185,BT,telecom,internet_fixe,49.25,1,12,2024-04-23,2026-08-01,churned
+S00000422,C0000065,A00000185,Vodafone,telecom,mobile,22.34,1,1,2025-11-02,,active
+S00000423,C0000065,A00000185,Aviva Home,logement,home_insurance,15.44,1,19,2025-01-10,,active
+S00000424,C0000065,A00000185,Sky,telecom,internet_fixe,39.0,1,23,2025-12-30,,active
+S00000425,C0000066,A00000190,O2,telecom,mobile,15.49,1,10,2026-07-03,,active
+S00000426,C0000066,A00000190,BT,telecom,internet_fixe,48.4,1,25,2025-09-09,,active
+S00000427,C0000066,A00000190,Xbox Game Pass,abonnements,gaming,12.99,1,13,2024-01-05,,active
+S00000428,C0000066,A00000190,EE,telecom,mobile,20.54,1,10,2025-11-27,2026-07-09,churned
+S00000429,C0000066,A00000190,British Gas,energie,gas,162.0,1,2,2025-11-24,,active
+S00000430,C0000066,A00000190,NOW TV,abonnements,streaming_video,9.99,1,13,2025-02-09,,active
+S00000431,C0000066,A00000190,Admiral Car,transport,car_insurance,37.53,1,20,2024-08-23,2026-01-08,churned
+S00000432,C0000066,A00000190,Nursery,famille,garde_enfant,401.95,1,3,2026-05-16,2026-12-04,active
+S00000433,C0000067,A00000193,BT,telecom,internet_fixe,44.92,1,3,2026-06-24,,active
+S00000434,C0000067,A00000193,PureGym,abonnements,gym,26.81,1,12,2024-01-02,,active
+S00000435,C0000067,A00000193,Aviva Home,logement,home_insurance,19.51,1,20,2023-08-17,,active
+S00000436,C0000067,A00000193,EDF Energy,energie,electricity,34.0,1,22,2026-10-04,2027-04-03,churned
+S00000437,C0000067,A00000193,British Gas,energie,gas,82.23,1,11,2024-03-10,2025-02-18,churned
+S00000438,C0000067,A00000193,Vodafone,telecom,mobile,22.76,1,7,2025-05-10,,active
+S00000439,C0000067,A00000193,Thames Water,energie,water,38.05,3,19,2023-03-27,,active
+S00000440,C0000067,A00000193,O2,telecom,mobile,22.23,1,14,2026-04-20,,active
+S00000441,C0000067,A00000193,Adobe,professionnel,software,51.99,1,18,2023-06-20,,active
+S00000442,C0000068,A00000196,Netflix,abonnements,streaming_video,13.08,1,26,2024-12-21,,active
+S00000443,C0000068,A00000196,Disney+,abonnements,streaming_video,7.99,1,4,2024-11-11,,active
+S00000444,C0000068,A00000196,BT,telecom,internet_fixe,37.71,1,19,2024-12-23,,active
+S00000445,C0000068,A00000196,Thames Water,energie,water,60.68,3,4,2022-12-06,,active
+S00000446,C0000068,A00000196,PureGym,abonnements,gym,25.47,1,26,2025-10-22,,active
+S00000447,C0000068,A00000196,Aviva Home,logement,home_insurance,20.6,1,25,2026-05-23,,active
+S00000448,C0000068,A00000196,British Gas,energie,gas,36.0,1,4,2026-07-24,2027-01-21,churned
+S00000449,C0000069,A00000199,Spotify,abonnements,streaming_music,11.99,1,13,2025-03-11,,active
+S00000450,C0000069,A00000199,EE,telecom,mobile,34.63,1,7,2024-04-05,,active
+S00000451,C0000069,A00000199,Vodafone,telecom,mobile,27.77,1,14,2023-12-31,,active
+S00000452,C0000069,A00000199,Google Workspace,professionnel,software,10.0,1,9,2026-04-11,,active
+S00000453,C0000070,A00000201,Aviva Home,logement,home_insurance,22.94,1,6,2026-04-22,,active
+S00000454,C0000070,A00000201,Vodafone,telecom,mobile,22.62,1,9,2024-11-09,,active
+S00000455,C0000070,A00000201,British Gas,energie,gas,96.8,1,26,2023-03-09,,active
+S00000456,C0000070,A00000201,Netflix,abonnements,streaming_video,11.9,1,12,2024-06-17,,active
+S00000457,C0000070,A00000201,EDF Energy,energie,electricity,63.75,1,15,2026-09-23,,active
+S00000458,C0000070,A00000201,BT,telecom,internet_fixe,44.37,1,7,2024-04-14,,active
+S00000459,C0000071,A00000204,EDF Energy,energie,electricity,153.0,1,18,2024-07-02,,active
+S00000460,C0000071,A00000204,Aviva Home,logement,home_insurance,12.19,1,17,2023-03-10,,active
+S00000461,C0000072,A00000205,BT,telecom,internet_fixe,40.15,1,14,2026-07-19,,active
+S00000462,C0000072,A00000205,EE,telecom,mobile,22.66,1,21,2024-03-03,,active
+S00000463,C0000072,A00000205,EDF Energy,energie,electricity,58.38,1,5,2023-04-27,,active
+S00000464,C0000072,A00000205,Spotify,abonnements,streaming_music,11.99,1,18,2026-09-14,,active
+S00000465,C0000072,A00000205,Admiral Car,transport,car_insurance,18.0,1,6,2025-12-11,,active
+S00000466,C0000072,A00000205,Vodafone,telecom,mobile,24.05,1,23,2023-03-02,,active
+S00000467,C0000073,A00000206,Amazon Prime,abonnements,streaming_video,8.99,1,12,2023-02-28,,active
+S00000468,C0000073,A00000206,British Gas,energie,gas,160.87,1,21,2023-03-23,,active
+S00000469,C0000073,A00000206,Disney+,abonnements,streaming_video,7.99,1,2,2023-11-01,,active
+S00000470,C0000073,A00000206,NOW TV,abonnements,streaming_video,9.99,1,14,2026-07-28,,active
+S00000471,C0000073,A00000206,Netflix,abonnements,streaming_video,10.38,1,18,2023-06-13,,active
+S00000472,C0000073,A00000206,EDF Energy,energie,electricity,64.82,1,14,2023-12-27,,active
+S00000473,C0000073,A00000206,PureGym,abonnements,gym,25.78,1,23,2025-07-16,,active
+S00000474,C0000073,A00000206,EE,telecom,mobile,29.36,1,11,2026-04-11,,active
+S00000475,C0000073,A00000206,Admiral Car,transport,car_insurance,64.02,1,13,2023-09-08,,active
+S00000476,C0000073,A00000206,O2,telecom,mobile,17.89,1,3,2023-11-21,,active
+S00000477,C0000073,A00000206,Nursery,famille,garde_enfant,630.59,1,8,2026-01-15,2026-12-04,active
+S00000478,C0000074,A00000211,Netflix,abonnements,streaming_video,10.78,1,27,2024-06-08,,active
+S00000479,C0000074,A00000211,EDF Energy,energie,electricity,66.24,1,19,2023-06-06,,active
+S00000480,C0000074,A00000211,BT,telecom,internet_fixe,42.85,1,1,2026-09-26,,active
+S00000481,C0000074,A00000211,Admiral Car,transport,car_insurance,29.74,1,3,2024-08-14,,active
+S00000482,C0000074,A00000211,Bupa,sante,health_insurance,68.12,1,17,2026-05-09,,active
+S00000483,C0000074,A00000211,EE,telecom,mobile,34.5,1,4,2026-01-03,,active
+S00000484,C0000074,A00000211,Spotify,abonnements,streaming_music,11.99,1,12,2023-01-31,,active
+S00000485,C0000074,A00000211,O2,telecom,mobile,26.38,1,13,2024-02-17,,active
+S00000486,C0000075,A00000214,Spotify,abonnements,streaming_music,11.99,1,22,2024-12-07,,active
+S00000487,C0000075,A00000214,Netflix,abonnements,streaming_video,12.06,1,27,2023-11-09,,active
+S00000488,C0000075,A00000214,EDF Energy,energie,electricity,109.23,1,14,2023-06-04,,active
+S00000489,C0000075,A00000214,Apple iCloud+,abonnements,cloud,2.99,1,28,2025-02-09,,active
+S00000490,C0000075,A00000214,Vodafone,telecom,mobile,12.55,1,16,2026-05-10,,active
+S00000491,C0000075,A00000214,Aviva Home,logement,home_insurance,18.02,1,13,2025-09-12,,active
+S00000492,C0000075,A00000214,Amazon Prime,abonnements,streaming_video,8.99,1,12,2024-08-20,,active
+S00000493,C0000075,A00000214,O2,telecom,mobile,30.65,1,28,2023-01-12,,active
+S00000494,C0000076,A00000218,Spotify,abonnements,streaming_music,11.99,1,2,2023-08-28,,active
+S00000495,C0000076,A00000218,BT,telecom,internet_fixe,49.03,1,4,2026-03-25,,active
+S00000496,C0000076,A00000218,Amazon Prime,abonnements,streaming_video,8.99,1,15,2024-08-28,,active
+S00000497,C0000077,A00000220,EE,telecom,mobile,25.7,1,26,2025-08-14,,active
+S00000498,C0000077,A00000220,Netflix,abonnements,streaming_video,11.15,1,18,2024-12-26,,active
+S00000499,C0000077,A00000220,O2,telecom,mobile,20.16,1,3,2023-11-19,,active
+S00000500,C0000077,A00000220,Thames Water,energie,water,51.69,3,19,2023-05-07,2024-08-05,churned
+S00000501,C0000077,A00000220,British Gas,energie,gas,36.19,1,4,2024-08-09,,active
+S00000502,C0000077,A00000220,Admiral Car,transport,car_insurance,41.95,1,20,2024-11-02,,active
+S00000503,C0000077,A00000224,Google Workspace,professionnel,software,10.0,1,24,2026-02-21,,active
+S00000504,C0000077,A00000220,EDF Energy,energie,electricity,120.33,1,27,2025-05-21,,active
+S00000505,C0000077,A00000220,Aviva Home,logement,home_insurance,22.2,1,11,2026-06-30,,active
+S00000506,C0000078,A00000225,Aviva Home,logement,home_insurance,25.0,1,12,2026-03-08,,active
+S00000507,C0000078,A00000225,British Gas,energie,gas,60.26,1,15,2025-02-06,,active
+S00000508,C0000078,A00000225,NOW TV,abonnements,streaming_video,9.99,1,16,2024-07-16,,active
+S00000509,C0000078,A00000225,Thames Water,energie,water,32.25,3,25,2025-04-01,,active
+S00000510,C0000078,A00000225,EE,telecom,mobile,29.66,1,16,2024-07-21,2025-01-29,churned
+S00000511,C0000078,A00000225,EDF Energy,energie,electricity,34.67,1,18,2024-01-20,,active
+S00000512,C0000078,A00000225,Netflix,abonnements,streaming_video,12.72,1,10,2025-08-11,,active
+S00000513,C0000078,A00000225,Admiral Car,transport,car_insurance,28.99,1,23,2024-06-30,,active
+S00000514,C0000078,A00000225,BT,telecom,internet_fixe,32.06,1,3,2024-11-07,,active
+S00000515,C0000079,A00000227,Aviva Home,logement,home_insurance,16.21,1,28,2025-01-20,2025-12-22,churned
+S00000516,C0000079,A00000227,British Gas,energie,gas,89.98,1,12,2026-03-02,,active
+S00000517,C0000079,A00000227,BT,telecom,internet_fixe,45.08,1,22,2024-03-04,,active
+S00000518,C0000079,A00000227,Sky,telecom,internet_fixe,36.02,1,3,2024-11-12,,active
+S00000519,C0000079,A00000227,Thames Water,energie,water,32.11,3,26,2025-02-26,,active
+S00000520,C0000079,A00000227,Admiral Car,transport,car_insurance,42.91,1,21,2025-03-23,,active
+S00000521,C0000079,A00000227,Spotify,abonnements,streaming_music,11.99,1,19,2024-05-23,,active
+S00000522,C0000080,A00000231,NOW TV,abonnements,streaming_video,9.99,1,5,2025-02-10,,active
+S00000523,C0000080,A00000233,Adobe,professionnel,software,51.99,1,26,2026-01-01,2026-11-03,churned
+S00000524,C0000080,A00000231,Thames Water,energie,water,16.8,3,15,2022-12-29,2025-04-08,churned
+S00000525,C0000080,A00000231,Sky,telecom,internet_fixe,48.0,1,16,2023-12-04,,active
+S00000526,C0000080,A00000231,EDF Energy,energie,electricity,133.43,1,13,2026-01-22,,active
+S00000527,C0000080,A00000231,British Gas,energie,gas,94.86,1,21,2024-10-30,,active
+S00000528,C0000080,A00000231,Apple iCloud+,abonnements,cloud,2.99,1,21,2025-08-26,,active
+S00000529,C0000080,A00000231,Amazon Prime,abonnements,streaming_video,8.99,1,5,2023-07-22,2026-05-05,churned
+S00000530,C0000080,A00000231,EE,telecom,mobile,30.7,1,3,2026-03-12,,active
+S00000531,C0000081,A00000234,Admiral Car,transport,car_insurance,31.94,1,17,2024-10-15,,active
+S00000532,C0000081,A00000234,Netflix,abonnements,streaming_video,11.12,1,5,2024-04-27,,active
+S00000533,C0000081,A00000234,EDF Energy,energie,electricity,79.91,1,1,2025-04-24,,active
+S00000534,C0000081,A00000234,BT,telecom,internet_fixe,50.95,1,14,2024-11-09,,active
+S00000535,C0000082,A00000235,EDF Energy,energie,electricity,88.79,1,6,2026-04-26,,active
+S00000536,C0000082,A00000235,Vodafone,telecom,mobile,16.89,1,7,2025-03-14,,active
+S00000537,C0000082,A00000235,The Times,abonnements,news,24.04,1,8,2025-06-16,2026-10-06,churned
+S00000538,C0000082,A00000235,O2,telecom,mobile,28.72,1,11,2026-09-06,,active
+S00000539,C0000082,A00000235,BT,telecom,internet_fixe,28.87,1,11,2024-04-28,,active
+S00000540,C0000082,A00000235,Xbox Game Pass,abonnements,gaming,12.99,1,12,2025-10-06,,active
+S00000541,C0000083,A00000238,EE,telecom,mobile,28.53,1,16,2024-09-24,,active
+S00000542,C0000083,A00000238,BT,telecom,internet_fixe,35.78,1,26,2026-05-23,,active
+S00000543,C0000083,A00000238,British Gas,energie,gas,96.55,1,21,2026-09-17,,active
+S00000544,C0000083,A00000238,EDF Energy,energie,electricity,103.96,1,25,2025-11-19,,active
+S00000545,C0000083,A00000238,O2,telecom,mobile,19.69,1,15,2025-07-27,,active
+S00000546,C0000083,A00000238,Sky,telecom,internet_fixe,35.89,1,17,2025-11-22,,active
+S00000547,C0000083,A00000238,Aviva Home,logement,home_insurance,16.02,1,12,2025-02-17,,active
+S00000548,C0000083,A00000238,Spotify,abonnements,streaming_music,11.99,1,19,2025-03-07,,active
+S00000549,C0000084,A00000241,EDF Energy,energie,electricity,70.88,1,4,2025-11-16,,active
+S00000550,C0000084,A00000241,Disney+,abonnements,streaming_video,7.99,1,10,2023-03-01,,active
+S00000551,C0000084,A00000241,British Gas,energie,gas,129.83,1,11,2025-04-30,,active
+S00000552,C0000084,A00000241,Aviva Home,logement,home_insurance,22.98,1,11,2026-08-22,,active
+S00000553,C0000084,A00000241,Admiral Car,transport,car_insurance,49.5,1,2,2025-10-26,2026-08-19,churned
+S00000554,C0000084,A00000241,Sky,telecom,internet_fixe,61.86,1,25,2023-08-02,,active
+S00000555,C0000084,A00000241,Netflix,abonnements,streaming_video,11.58,1,7,2025-03-19,,active
+S00000556,C0000085,A00000245,BT,telecom,internet_fixe,41.47,1,11,2025-11-29,,active
+S00000557,C0000085,A00000245,EE,telecom,mobile,29.37,1,16,2025-02-28,2026-07-07,churned
+S00000558,C0000085,A00000245,Netflix,abonnements,streaming_video,10.33,1,19,2026-02-27,,active
+S00000559,C0000085,A00000245,Aviva Home,logement,home_insurance,32.4,1,20,2025-09-17,2026-05-14,churned
+S00000560,C0000085,A00000245,Admiral Car,transport,car_insurance,18.0,1,13,2024-12-11,,active
+S00000561,C0000085,A00000245,Amazon Prime,abonnements,streaming_video,8.99,1,7,2024-10-26,,active
+S00000562,C0000085,A00000245,Spotify,abonnements,streaming_music,11.99,1,9,2025-08-01,,active
+S00000563,C0000085,A00000245,Vodafone,telecom,mobile,27.64,1,28,2023-04-24,,active
+S00000564,C0000085,A00000245,The Times,abonnements,news,23.15,1,17,2024-03-22,,active
+S00000565,C0000085,A00000245,O2,telecom,mobile,34.42,1,8,2024-03-04,,active
+S00000566,C0000086,A00000249,EE,telecom,mobile,24.07,1,15,2024-03-01,2025-07-02,churned
+S00000567,C0000086,A00000249,Vodafone,telecom,mobile,23.42,1,27,2025-09-17,,active
+S00000568,C0000086,A00000249,Aviva Home,logement,home_insurance,14.95,1,22,2024-06-13,,active
+S00000569,C0000087,A00000250,Spotify,abonnements,streaming_music,11.99,1,3,2023-11-16,,active
+S00000570,C0000087,A00000250,Amazon Prime,abonnements,streaming_video,8.99,1,27,2025-08-11,,active
+S00000571,C0000087,A00000250,Aviva Home,logement,home_insurance,12.07,1,21,2023-03-29,,active
+S00000572,C0000087,A00000250,Sky,telecom,internet_fixe,70.41,1,7,2026-03-25,2026-10-10,churned
+S00000573,C0000087,A00000250,Vodafone,telecom,mobile,32.35,1,15,2023-09-16,,active
+S00000574,C0000088,A00000252,Spotify,abonnements,streaming_music,11.99,1,5,2026-09-25,2027-03-24,churned
+S00000575,C0000088,A00000252,NOW TV,abonnements,streaming_video,9.99,1,2,2025-05-20,2026-05-07,churned
+S00000576,C0000088,A00000252,Bupa,sante,health_insurance,32.34,1,19,2026-01-17,2026-09-03,churned
+S00000577,C0000088,A00000252,EDF Energy,energie,electricity,133.09,1,2,2023-10-10,,active
+S00000578,C0000088,A00000252,Netflix,abonnements,streaming_video,12.33,1,1,2026-08-29,,active
+S00000579,C0000088,A00000252,Apple iCloud+,abonnements,cloud,2.99,1,9,2026-05-14,,active
+S00000580,C0000088,A00000252,BT,telecom,internet_fixe,34.79,1,3,2023-08-20,,active
+S00000581,C0000088,A00000252,Disney+,abonnements,streaming_video,7.99,1,4,2023-12-21,,active
+S00000582,C0000088,A00000252,British Gas,energie,gas,87.65,1,27,2023-09-11,,active
+S00000583,C0000088,A00000252,Sky,telecom,internet_fixe,47.46,1,6,2025-03-07,,active
+S00000584,C0000088,A00000252,Thames Water,energie,water,69.74,3,3,2024-03-25,,active
+S00000585,C0000089,A00000254,Thames Water,energie,water,16.8,3,19,2024-07-20,,active
+S00000586,C0000089,A00000254,Sky,telecom,internet_fixe,50.93,1,23,2024-10-19,2026-08-30,churned
+S00000587,C0000089,A00000254,EE,telecom,mobile,35.44,1,15,2026-02-16,,active
+S00000588,C0000089,A00000254,BT,telecom,internet_fixe,25.31,1,6,2024-11-25,,active
+S00000589,C0000090,A00000258,Admiral Car,transport,car_insurance,60.26,1,4,2024-04-01,,active
+S00000590,C0000090,A00000258,EE,telecom,mobile,29.4,1,5,2023-09-30,,active
+S00000591,C0000090,A00000258,Vodafone,telecom,mobile,30.63,1,23,2023-09-25,,active
+S00000592,C0000090,A00000258,British Gas,energie,gas,60.7,1,23,2025-12-11,,active
+S00000593,C0000090,A00000258,Spotify,abonnements,streaming_music,11.99,1,26,2025-07-31,,active
+S00000594,C0000090,A00000258,NOW TV,abonnements,streaming_video,9.99,1,14,2024-10-13,,active
+S00000595,C0000090,A00000258,Thames Water,energie,water,62.77,3,27,2024-10-06,,active
+S00000596,C0000090,A00000261,Google Workspace,professionnel,software,10.0,1,11,2024-09-24,,active
+S00000597,C0000090,A00000258,EDF Energy,energie,electricity,120.68,1,2,2026-05-04,2026-10-31,churned
+S00000598,C0000090,A00000261,Adobe,professionnel,software,51.99,1,13,2024-06-25,,active
+S00000599,C0000090,A00000258,Amazon Prime,abonnements,streaming_video,8.99,1,12,2026-09-17,2027-03-16,churned
+S00000600,C0000090,A00000258,Apple iCloud+,abonnements,cloud,2.99,1,15,2023-01-25,,active
+S00000601,C0000090,A00000258,O2,telecom,mobile,33.14,1,15,2023-03-22,2025-10-15,churned
+S00000602,C0000090,A00000258,Netflix,abonnements,streaming_video,11.61,1,7,2025-08-11,2026-08-12,churned
+S00000603,C0000091,A00000263,O2,telecom,mobile,24.34,1,13,2024-12-04,,active
+S00000604,C0000091,A00000263,British Gas,energie,gas,88.34,1,14,2023-02-06,,active
+S00000605,C0000091,A00000263,Netflix,abonnements,streaming_video,10.87,1,14,2023-07-05,,active
+S00000606,C0000091,A00000263,Vodafone,telecom,mobile,17.72,1,21,2023-02-03,,active
+S00000607,C0000091,A00000263,EE,telecom,mobile,26.25,1,6,2024-12-09,,active
+S00000608,C0000091,A00000263,Thames Water,energie,water,67.5,3,26,2023-08-01,,active
+S00000609,C0000091,A00000263,Aviva Home,logement,home_insurance,18.52,1,2,2026-06-18,,active
+S00000610,C0000091,A00000263,BT,telecom,internet_fixe,40.95,1,17,2023-09-10,,active
+S00000611,C0000092,A00000267,Vodafone,telecom,mobile,18.66,1,23,2025-11-10,2026-07-20,churned
+S00000612,C0000092,A00000267,EE,telecom,mobile,23.5,1,17,2026-07-05,,active
+S00000613,C0000092,A00000267,Thames Water,energie,water,42.61,3,13,2024-11-24,,active
+S00000614,C0000092,A00000267,O2,telecom,mobile,22.0,1,17,2023-05-03,,active
+S00000615,C0000092,A00000267,British Gas,energie,gas,70.22,1,15,2024-09-23,,active
+S00000616,C0000092,A00000267,Aviva Home,logement,home_insurance,7.62,1,26,2025-09-25,,active
+S00000617,C0000092,A00000267,PureGym,abonnements,gym,23.09,1,22,2023-11-13,,active
+S00000618,C0000092,A00000267,Amazon Prime,abonnements,streaming_video,8.99,1,19,2023-08-22,,active
+S00000619,C0000092,A00000267,Nursery,famille,garde_enfant,636.51,1,5,2025-02-04,2026-12-04,active
+S00000620,C0000093,A00000269,British Gas,energie,gas,77.74,1,19,2026-01-29,,active
+S00000621,C0000093,A00000269,Sky,telecom,internet_fixe,45.28,1,10,2024-08-01,2025-08-10,churned
+S00000622,C0000093,A00000269,Admiral Car,transport,car_insurance,60.38,1,28,2023-06-07,,active
+S00000623,C0000093,A00000269,Amazon Prime,abonnements,streaming_video,8.99,1,24,2026-09-24,,active
+S00000624,C0000093,A00000269,BT,telecom,internet_fixe,30.83,1,16,2023-12-22,,active
+S00000625,C0000093,A00000269,EDF Energy,energie,electricity,63.45,1,12,2023-09-18,,active
+S00000626,C0000093,A00000269,O2,telecom,mobile,29.52,1,4,2023-11-13,2024-11-28,churned
+S00000627,C0000093,A00000269,EE,telecom,mobile,41.41,1,7,2024-12-30,,active
+S00000628,C0000093,A00000269,Nursery,famille,garde_enfant,543.39,1,10,2025-05-10,2026-12-04,active
+S00000629,C0000094,A00000272,O2,telecom,mobile,22.94,1,27,2026-04-17,2026-10-18,churned
+S00000630,C0000094,A00000272,British Gas,energie,gas,94.4,1,14,2025-06-13,,active
+S00000631,C0000094,A00000272,BT,telecom,internet_fixe,45.16,1,12,2023-01-04,,active
+S00000632,C0000094,A00000272,Aviva Home,logement,home_insurance,22.99,1,17,2025-07-14,,active
+S00000633,C0000094,A00000272,Thames Water,energie,water,42.05,3,15,2024-11-23,2025-06-21,churned
+S00000634,C0000094,A00000272,Vodafone,telecom,mobile,29.52,1,3,2024-10-04,2025-08-28,churned
+S00000635,C0000094,A00000272,Admiral Car,transport,car_insurance,55.04,1,13,2026-07-06,,active
+S00000636,C0000094,A00000272,Sky,telecom,internet_fixe,34.3,1,23,2024-05-19,,active
+S00000637,C0000094,A00000272,EDF Energy,energie,electricity,34.0,1,14,2025-11-17,,active
+S00000638,C0000094,A00000272,Netflix,abonnements,streaming_video,11.78,1,2,2024-06-08,2025-10-21,churned
+S00000639,C0000094,A00000272,Amazon Prime,abonnements,streaming_video,8.99,1,22,2026-09-30,,active
+S00000640,C0000094,A00000272,Nursery,famille,garde_enfant,637.34,1,2,2024-06-04,2026-12-04,active
+S00000641,C0000095,A00000275,Vodafone,telecom,mobile,31.34,1,10,2024-04-04,,active
+S00000642,C0000095,A00000275,Thames Water,energie,water,21.62,3,19,2023-01-12,,active
+S00000643,C0000095,A00000275,O2,telecom,mobile,22.85,1,18,2024-07-22,,active
+S00000644,C0000096,A00000279,Apple iCloud+,abonnements,cloud,2.99,1,9,2026-04-06,,active
+S00000645,C0000096,A00000279,EDF Energy,energie,electricity,75.76,1,24,2024-05-11,2025-06-21,churned
+S00000646,C0000096,A00000279,British Gas,energie,gas,94.89,1,23,2023-03-04,,active
+S00000647,C0000096,A00000279,EE,telecom,mobile,28.71,1,8,2025-10-17,,active
+S00000648,C0000096,A00000279,Admiral Car,transport,car_insurance,36.15,1,8,2025-11-21,,active
+S00000649,C0000097,A00000283,British Gas,energie,gas,42.85,1,14,2023-06-08,,active
+S00000650,C0000097,A00000283,EDF Energy,energie,electricity,63.06,1,26,2025-02-10,,active
+S00000651,C0000097,A00000283,BT,telecom,internet_fixe,35.62,1,2,2025-07-20,,active
+S00000652,C0000097,A00000283,Disney+,abonnements,streaming_video,7.99,1,19,2024-07-19,,active
+S00000653,C0000097,A00000283,Admiral Car,transport,car_insurance,56.68,1,8,2025-01-23,2025-11-19,churned
+S00000654,C0000097,A00000283,Sky,telecom,internet_fixe,43.02,1,27,2025-05-05,,active
+S00000655,C0000098,A00000287,Admiral Car,transport,car_insurance,36.47,1,27,2025-03-10,,active
+S00000656,C0000098,A00000287,Thames Water,energie,water,25.67,3,15,2026-01-30,,active
+S00000657,C0000098,A00000287,Amazon Prime,abonnements,streaming_video,8.99,1,10,2024-10-15,,active
+S00000658,C0000098,A00000287,EDF Energy,energie,electricity,66.46,1,25,2023-01-31,,active
+S00000659,C0000098,A00000287,Sky,telecom,internet_fixe,53.47,1,24,2023-08-12,,active
+S00000660,C0000098,A00000287,O2,telecom,mobile,23.92,1,10,2024-04-15,,active
+S00000661,C0000099,A00000288,Netflix,abonnements,streaming_video,10.09,1,21,2026-06-16,,active
+S00000662,C0000099,A00000288,PureGym,abonnements,gym,28.21,1,5,2023-03-30,,active
+S00000663,C0000099,A00000288,Amazon Prime,abonnements,streaming_video,8.99,1,1,2024-04-03,,active
+S00000664,C0000099,A00000288,Thames Water,energie,water,30.92,3,19,2024-05-03,2025-06-10,churned
+S00000665,C0000099,A00000288,BT,telecom,internet_fixe,42.51,1,27,2023-04-09,,active
+S00000666,C0000099,A00000288,Disney+,abonnements,streaming_video,7.99,1,19,2023-10-09,,active
+S00000667,C0000100,A00000291,Apple iCloud+,abonnements,cloud,2.99,1,1,2024-12-01,,active
+S00000668,C0000100,A00000291,Admiral Car,transport,car_insurance,53.65,1,20,2025-06-24,,active
+S00000669,C0000100,A00000291,BT,telecom,internet_fixe,39.05,1,25,2024-08-27,,active
+S00000670,C0000100,A00000291,Vodafone,telecom,mobile,29.93,1,13,2026-02-17,,active
+S00000671,C0000100,A00000291,Bupa,sante,health_insurance,59.06,1,14,2023-06-07,,active
+S00000672,C0000100,A00000291,EDF Energy,energie,electricity,65.01,1,27,2025-01-27,,active
+S00000673,C0000100,A00000291,Netflix,abonnements,streaming_video,12.6,1,5,2023-06-03,2026-04-02,churned
+S00000674,C0000100,A00000291,Spotify,abonnements,streaming_music,11.99,1,3,2025-01-14,,active
+S00000675,C0000100,A00000291,Aviva Home,logement,home_insurance,14.86,1,5,2023-11-11,,active
+S00000676,C0000100,A00000293,Adobe,professionnel,software,51.99,1,4,2026-02-09,,active
+S00000677,C0000100,A00000291,Amazon Prime,abonnements,streaming_video,8.99,1,4,2026-01-14,,active
+S00000678,C0000100,A00000291,EE,telecom,mobile,34.31,1,2,2024-12-12,,active

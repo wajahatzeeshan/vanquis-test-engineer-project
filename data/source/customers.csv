@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,sex,age,birth_date,city,postal_code,country,locale_code,family_situation,num_children,profession,customer_segment,profile,bank_preset,monthly_income,estimated_wealth,financial_score,risk_appetite,customer_since
+C0000001,Wendy,Jackson,F,42,1984-06-03,London,SW16 1FQ,United Kingdom,uk,cohabiting,1,accountant,STANDARD,family,regional,4687.17,46011.69,726,moderate,2023-11-22
+C0000002,Gillian,James,F,26,2000-08-11,Plymouth,PL8 8SV,United Kingdom,uk,single,2,data analyst,STANDARD,young_professional,retail_mass,3019.38,5404.25,663,moderate,2018-09-11
+C0000003,Henry,Garner,M,30,1996-06-30,Cardiff,CF12 9ZF,United Kingdom,uk,cohabiting,0,software developer,STANDARD,young_professional,young_neobank,2841.03,4130.99,689,moderate,2018-09-12
+C0000004,Yvonne,Alexander,F,28,1998-10-29,Reading,RG14 8XM,United Kingdom,uk,cohabiting,0,junior consultant,STANDARD,young_professional,regional,2169.59,4420.82,656,moderate,2016-04-22
+C0000005,Gail,Stanley,F,37,1989-06-10,Bristol,BS3 5QM,United Kingdom,uk,cohabiting,1,nurse,STANDARD,family,private,1812.27,13941.24,675,moderate,2013-12-03
+C0000006,Elizabeth,Smith,F,46,1980-02-24,London,SW14 8IW,United Kingdom,uk,married,2,freelance developer,PRO,freelancer,young_neobank,1444.0,5748.16,668,moderate,2021-05-03
+C0000007,Leah,McCarthy,F,46,1980-01-24,London,SW20 4PZ,United Kingdom,uk,cohabiting,0,support worker,VULNERABLE,vulnerable,regional,1800.57,398.1,498,conservative,2009-03-04
+C0000008,Jill,Russell,F,33,1993-11-17,Birmingham,B8 6EG,United Kingdom,uk,civil_partnership,2,support worker,VULNERABLE,vulnerable,young_neobank,1588.66,1099.92,497,conservative,2020-04-14
+C0000009,Maurice,Wilson,M,39,1987-07-28,London,SW6 3LD,United Kingdom,uk,married,1,teacher,STANDARD,family,private,5221.14,17335.29,733,moderate,2015-10-17
+C0000010,Gillian,Butler,F,43,1983-09-04,Liverpool,L18 8FG,United Kingdom,uk,married,3,teacher,STANDARD,family,retail_mass,2511.28,17540.63,682,moderate,2001-08-09
+C0000011,Marilyn,Johnson,F,31,1995-07-08,Derby,DE6 5TN,United Kingdom,uk,cohabiting,1,team leader,STANDARD,family,regional,6662.48,22483.16,741,moderate,2025-06-18
+C0000012,Joanne,Brooks,F,39,1987-10-02,London,SW8 4NV,United Kingdom,uk,married,0,chief executive,PRIVATE,high_earner,regional,14215.66,489815.92,842,dynamic,2005-08-20
+C0000013,Laura,Newton,F,26,2000-04-26,Newcastle,NE5 6ON,United Kingdom,uk,single,2,junior consultant,STANDARD,young_professional,young_neobank,2016.16,4108.06,654,moderate,2019-08-13
+C0000014,Diana,Jackson,F,81,1945-03-03,Birmingham,B5 9NM,United Kingdom,uk,divorced,1,pensioner,SENIOR,retiree,retail_mass,1692.92,28109.44,753,conservative,2011-12-27
+C0000015,Lydia,Warner,F,31,1995-04-21,London,SW7 7II,United Kingdom,uk,cohabiting,0,unemployed,VULNERABLE,vulnerable,young_neobank,1581.78,669.82,504,conservative,2018-04-27
+C0000016,Dylan,Adams,M,31,1995-12-01,London,SW9 4VI,United Kingdom,uk,civil_partnership,0,software developer,STANDARD,young_professional,young_neobank,2334.72,6278.0,674,moderate,2013-05-31
+C0000017,Diana,Marshall,F,32,1994-01-22,Edinburgh,EH15 1SJ,United Kingdom,uk,cohabiting,1,accountant,STANDARD,family,private,5254.33,57690.04,705,moderate,2012-05-28
+C0000018,Harry,Clayton,M,33,1992-12-27,London,SW9 9DF,United Kingdom,uk,civil_partnership,1,software developer,STANDARD,young_professional,retail_mass,2348.03,3469.7,685,moderate,2011-04-05
+C0000019,Phillip,Graham,M,32,1994-11-23,London,SW18 8OH,United Kingdom,uk,civil_partnership,0,software developer,STANDARD,young_professional,regional,2303.09,1721.84,681,moderate,2020-03-03
+C0000020,Sharon,Rahman,F,69,1957-10-04,Bristol,BS11 1GL,United Kingdom,uk,widowed,1,retired civil servant,SENIOR,retiree,regional,987.41,16153.25,732,conservative,2003-09-13
+C0000021,Gail,Turner,F,49,1977-03-13,London,SW4 1CO,United Kingdom,uk,civil_partnership,1,investor,PRIVATE,investor,private,4694.99,383728.54,851,aggressive,2019-06-14
+C0000022,Howard,Gregory,M,83,1943-05-22,Coventry,CV20 3OD,United Kingdom,uk,married,2,retired director,SENIOR,retiree,regional,1338.3,14424.68,735,conservative,2012-10-29
+C0000023,Brian,Parker,M,34,1992-09-18,York,YO16 7VV,United Kingdom,uk,married,2,project officer,STANDARD,young_professional,young_neobank,1691.28,4012.42,659,moderate,2010-11-08
+C0000024,Charlene,Williams,F,53,1973-04-06,Nottingham,NG15 5YT,United Kingdom,uk,divorced,1,product manager,PREMIUM,manager,private,6413.44,33053.6,755,dynamic,2004-12-18
+C0000025,Pauline,Johnson,F,48,1978-07-30,Liverpool,L17 8JL,United Kingdom,uk,single,2,solicitor,PRIVATE,high_earner,private,5724.76,183562.92,800,dynamic,2000-11-14
+C0000026,Leah,Jenkins,F,30,1996-03-31,Liverpool,L6 7LH,United Kingdom,uk,single,0,founder,PRO_PREMIUM,entrepreneur,private,2470.0,38430.93,711,aggressive,2015-05-11
+C0000027,Elliott,Sutton,M,40,1986-07-24,Birmingham,B2 2QN,United Kingdom,uk,married,1,trader,PRIVATE,investor,private,4218.54,133383.46,832,aggressive,2006-10-10
+C0000028,Jenna,Reid,F,30,1996-09-20,London,SW14 4AD,United Kingdom,uk,widowed,2,sales executive,STANDARD,young_professional,retail_mass,2264.4,1854.29,665,moderate,2024-04-08
+C0000029,Eileen,Clarke,F,19,2007-01-13,Birmingham,B2 7VY,United Kingdom,uk,single,0,apprentice,YOUTH,student,young_neobank,414.28,69.46,530,conservative,2025-01-07
+C0000030,Sheila,Phillips,F,23,2003-07-27,London,SW10 7SF,United Kingdom,uk,single,0,apprentice,YOUTH,student,regional,494.43,334.58,558,conservative,2021-11-18
+C0000031,Geraldine,Sykes,F,34,1992-12-12,Glasgow,G1 1DA,United Kingdom,uk,civil_partnership,1,junior consultant,STANDARD,young_professional,young_neobank,2813.69,4735.56,666,moderate,2013-04-16
+C0000032,Ricky,Smith,M,77,1949-01-05,Nottingham,NG14 1MK,United Kingdom,uk,married,1,pensioner,SENIOR,retiree,retail_mass,1738.23,13942.65,734,conservative,2019-09-29
+C0000033,Alan,May,M,55,1971-07-02,Leeds,LS10 2EB,United Kingdom,uk,single,0,support worker,VULNERABLE,vulnerable,young_neobank,1178.51,1158.76,498,conservative,2021-04-25
+C0000034,Melissa,Baker,F,65,1961-04-12,Exeter,EX5 5BZ,United Kingdom,uk,civil_partnership,1,managing director,PRIVATE,high_earner,private,6353.92,187931.97,819,dynamic,2002-09-08
+C0000035,Christine,Welch,F,36,1990-07-28,York,YO17 7ZJ,United Kingdom,uk,married,1,fund manager,PRIVATE,investor,private,6615.58,435220.25,872,aggressive,2025-10-08
+C0000036,Lawrence,Brookes,M,60,1966-11-15,London,SW4 1KB,United Kingdom,uk,married,0,business owner,PRO_PREMIUM,entrepreneur,retail_mass,8131.87,228628.38,757,aggressive,2024-08-14
+C0000037,Marcus,Scott,M,69,1957-07-11,London,SW20 2ZO,United Kingdom,uk,single,0,retired director,SENIOR,retiree,private,732.24,10534.98,714,conservative,2005-09-13
+C0000038,Jacob,Patel,M,28,1998-11-11,Birmingham,B11 4WT,United Kingdom,uk,widowed,0,project officer,STANDARD,young_professional,young_neobank,2078.02,5896.04,668,moderate,2016-02-17
+C0000039,Nigel,Edwards,M,42,1984-05-25,Newcastle,NE13 6XN,United Kingdom,uk,civil_partnership,1,senior manager,PREMIUM,manager,private,7329.97,22873.71,755,dynamic,2007-10-07
+C0000040,Frank,Thomson,M,19,2007-05-23,Aberdeen,AB1 8BQ,United Kingdom,uk,single,0,postgraduate student,YOUTH,student,young_neobank,692.57,689.48,546,conservative,2025-09-20
+C0000041,Jacqueline,Singh,F,18,2008-05-27,London,SW14 8NJ,United Kingdom,uk,cohabiting,0,PhD researcher,YOUTH,student,young_neobank,744.35,734.82,578,conservative,2025-02-01
+C0000042,Grace,Kelly,F,33,1993-06-06,London,SW20 3OH,United Kingdom,uk,cohabiting,0,sales executive,STANDARD,young_professional,young_neobank,2356.33,1371.04,684,moderate,2019-02-27
+C0000043,Maria,Martin,F,19,2007-03-06,London,SW11 5QC,United Kingdom,uk,single,0,postgraduate student,YOUTH,student,young_neobank,577.51,118.87,547,conservative,2026-10-23
+C0000044,Ricky,Jackson,M,31,1995-11-03,Southampton,SO4 6LC,United Kingdom,uk,single,1,junior consultant,STANDARD,young_professional,retail_mass,1820.38,3603.13,670,moderate,2013-06-29
+C0000045,Oliver,Johnson,M,54,1972-02-03,London,SW8 7AC,United Kingdom,uk,civil_partnership,2,chief executive,PRIVATE,high_earner,retail_mass,13528.8,327793.16,824,dynamic,2009-05-10
+C0000046,Samantha,Mason,F,41,1985-07-25,Norwich,NR12 5YE,United Kingdom,uk,married,0,support worker,VULNERABLE,vulnerable,regional,1409.47,241.26,499,conservative,2022-04-25
+C0000047,Alison,Harris,F,39,1987-08-27,Sheffield,S4 9MM,United Kingdom,uk,married,2,teacher,STANDARD,family,retail_mass,4026.09,21885.28,726,moderate,2005-04-18
+C0000048,Gerald,Taylor,M,51,1975-03-22,Sheffield,S7 1PE,United Kingdom,uk,civil_partnership,2,product manager,PREMIUM,manager,regional,6257.91,21213.21,778,dynamic,2022-09-28
+C0000049,Louise,Kennedy,F,25,2001-02-12,London,SW9 9LP,United Kingdom,uk,married,1,freelance designer,PRO,freelancer,retail_mass,4514.13,35525.7,722,moderate,2024-05-08
+C0000050,Alison,Davies,F,33,1993-05-16,Birmingham,B5 4YD,United Kingdom,uk,divorced,1,director,PREMIUM,manager,private,5318.72,38358.05,762,dynamic,2011-09-01
+C0000051,Christian,Lambert,M,53,1973-08-12,London,SW12 4KW,United Kingdom,uk,divorced,1,managing director,PRIVATE,high_earner,retail_mass,7076.5,112266.92,814,dynamic,1997-07-20
+C0000052,Tony,Miller,M,55,1971-08-14,Edinburgh,EH20 2KM,United Kingdom,uk,married,2,consultant surgeon,PRIVATE,high_earner,private,6237.61,174934.68,824,dynamic,2015-03-27
+C0000053,Stanley,Hutchinson,M,30,1996-03-18,Reading,RG12 6DQ,United Kingdom,uk,divorced,1,data analyst,STANDARD,young_professional,young_neobank,3042.25,4126.43,700,moderate,2014-03-18
+C0000054,Vanessa,Bailey,F,68,1958-07-25,London,SW5 3TE,United Kingdom,uk,married,2,retired director,SENIOR,retiree,regional,767.62,11625.76,724,conservative,2004-11-23
+C0000055,Gregory,Davies,M,22,2004-01-12,London,SW18 2UO,United Kingdom,uk,cohabiting,0,apprentice,YOUTH,student,young_neobank,966.58,678.33,586,conservative,2022-08-03
+C0000056,Janice,Wood,F,60,1966-02-11,London,SW20 6BD,United Kingdom,uk,married,2,fund manager,PRIVATE,investor,private,1710.0,85052.01,804,aggressive,2003-04-06
+C0000057,Marilyn,Stephens,F,82,1944-04-01,London,SW11 7GI,United Kingdom,uk,married,2,retired director,SENIOR,retiree,retail_mass,1902.51,32364.5,756,conservative,2005-09-07
+C0000058,Janice,Smith,F,25,2001-03-24,Birmingham,B6 2TN,United Kingdom,uk,single,1,sales executive,STANDARD,young_professional,retail_mass,1688.88,1833.15,655,moderate,2019-05-25
+C0000059,Samuel,Marshall,M,65,1961-02-05,London,SW20 2QC,United Kingdom,uk,married,1,fund manager,PRIVATE,investor,private,3709.07,68697.77,819,aggressive,2017-04-04
+C0000060,Jemma,Gill,F,36,1990-10-02,Edinburgh,EH13 1NR,United Kingdom,uk,married,2,investor,PRIVATE,investor,private,4155.18,541169.65,858,aggressive,2007-12-21
+C0000061,Owen,Clements,M,77,1949-01-23,London,SW18 9RN,United Kingdom,uk,married,1,pensioner,SENIOR,retiree,regional,2325.61,30416.43,734,conservative,2013-02-13
+C0000062,Julian,Flynn,M,47,1979-01-09,London,SW6 5YO,United Kingdom,uk,civil_partnership,1,teacher,STANDARD,family,private,6054.44,60477.25,714,moderate,2006-09-21
+C0000063,Gareth,Williams,M,70,1956-02-17,London,SW7 5BO,United Kingdom,uk,married,3,retired civil servant,SENIOR,retiree,regional,980.88,12271.71,712,conservative,2014-03-18
+C0000064,Eleanor,Watkins,F,51,1975-09-09,York,YO14 7UR,United Kingdom,uk,single,0,chief executive,PRIVATE,high_earner,private,10076.85,919783.27,831,dynamic,2012-01-12
+C0000065,Emma,McKenzie,F,61,1965-06-05,London,SW14 3SH,United Kingdom,uk,married,0,managing director,PRIVATE,high_earner,private,7961.6,282321.79,811,dynamic,2000-02-24
+C0000066,Marilyn,Johnson,F,34,1992-10-20,Portsmouth,PO20 8XT,United Kingdom,uk,single,1,junior consultant,STANDARD,young_professional,young_neobank,2596.65,6593.54,670,moderate,2019-09-18
+C0000067,Mitchell,Short,M,29,1997-02-19,Leeds,LS14 4VU,United Kingdom,uk,cohabiting,2,junior consultant,STANDARD,young_professional,young_neobank,2537.74,4965.91,665,moderate,2017-12-24
+C0000068,Carl,Butler,M,34,1992-04-22,London,SW20 8PS,United Kingdom,uk,civil_partnership,3,teacher,STANDARD,family,private,3139.43,7014.69,685,moderate,2013-06-28
+C0000069,Beverley,Jones,F,34,1992-11-21,London,SW3 6GJ,United Kingdom,uk,civil_partnership,0,software developer,STANDARD,young_professional,retail_mass,1835.5,2068.19,642,moderate,2010-08-06
+C0000070,Vincent,Lee,M,47,1979-03-20,London,SW2 2KC,United Kingdom,uk,civil_partnership,1,nurse,STANDARD,family,retail_mass,3079.78,28889.33,688,moderate,2000-09-20
+C0000071,Molly,Todd,F,55,1971-07-21,Birmingham,B2 1JZ,United Kingdom,uk,civil_partnership,0,part-time worker,VULNERABLE,vulnerable,young_neobank,1421.67,1254.89,493,conservative,1998-03-20
+C0000072,Jill,Knight,F,31,1995-08-07,Reading,RG11 7EG,United Kingdom,uk,single,1,junior consultant,STANDARD,young_professional,regional,3046.66,6241.84,664,moderate,2012-12-16
+C0000073,Julia,Jones,F,42,1984-05-04,London,SW11 6UU,United Kingdom,uk,married,3,senior manager,PREMIUM,manager,retail_mass,4623.84,31471.09,774,dynamic,2002-03-26
+C0000074,Gordon,Mitchell,M,52,1974-09-14,London,SW20 3HP,United Kingdom,uk,civil_partnership,0,product manager,PREMIUM,manager,private,5896.34,77956.65,771,dynamic,2017-10-14
+C0000075,Guy,Parker,M,42,1984-04-06,London,SW7 6AK,United Kingdom,uk,married,1,investor,PRIVATE,investor,private,2381.45,120272.28,805,aggressive,2006-01-10
+C0000076,Valerie,Jennings,F,33,1993-04-04,London,SW9 8JN,United Kingdom,uk,divorced,0,support worker,VULNERABLE,vulnerable,regional,927.65,775.49,505,conservative,2015-12-05
+C0000077,Julia,Hill,F,38,1988-09-28,London,SW17 6AC,United Kingdom,uk,civil_partnership,1,business owner,PRO_PREMIUM,entrepreneur,regional,5771.85,128719.49,738,aggressive,2014-07-09
+C0000078,Kieran,May,M,27,1999-04-02,Cardiff,CF19 3OD,United Kingdom,uk,widowed,0,software developer,STANDARD,young_professional,retail_mass,2797.74,1627.41,675,moderate,2017-07-24
+C0000079,Sam,Thomas,M,42,1984-06-11,Leeds,LS19 8MQ,United Kingdom,uk,married,3,director,PREMIUM,manager,private,4904.85,37879.1,762,dynamic,2002-09-29
+C0000080,Maria,Browne,F,54,1972-12-07,London,SW1 5LU,United Kingdom,uk,cohabiting,0,freelance developer,PRO,freelancer,young_neobank,2462.07,16670.98,703,moderate,2009-09-26
+C0000081,Robert,Green,M,23,2003-05-23,Cardiff,CF12 1TR,United Kingdom,uk,single,0,PhD researcher,YOUTH,student,young_neobank,875.51,160.47,584,conservative,2021-04-23
+C0000082,Laura,Wood,F,40,1986-07-11,London,SW11 6BC,United Kingdom,uk,married,1,senior manager,PREMIUM,manager,private,3359.9,29660.93,765,dynamic,2011-03-05
+C0000083,Glenn,Williams,M,45,1981-07-24,London,SW20 7UC,United Kingdom,uk,married,4,accountant,STANDARD,family,retail_mass,3426.77,18301.08,683,moderate,2005-03-10
+C0000084,Kerry,Jennings,F,31,1995-06-27,Leeds,LS14 3JJ,United Kingdom,uk,married,1,team leader,STANDARD,family,regional,4710.05,15517.56,700,moderate,2013-09-03
+C0000085,Shannon,Walters,F,40,1986-05-11,London,SW16 7LU,United Kingdom,uk,divorced,1,partner,PRIVATE,high_earner,private,10277.73,100503.31,837,dynamic,2020-04-16
+C0000086,Gemma,Howell,F,24,2002-12-10,Liverpool,L2 3LP,United Kingdom,uk,cohabiting,0,PhD researcher,YOUTH,student,young_neobank,658.99,618.45,557,conservative,2019-12-20
+C0000087,Antony,Morgan,M,30,1996-08-25,Portsmouth,PO9 3QU,United Kingdom,uk,single,2,junior consultant,STANDARD,young_professional,young_neobank,2241.72,5891.68,665,moderate,2014-07-23
+C0000088,Hayley,Davies,F,32,1994-11-17,Cardiff,CF19 7FU,United Kingdom,uk,married,2,head of department,PREMIUM,manager,private,1976.0,10316.49,725,dynamic,2020-07-31
+C0000089,Lynn,Dyer,F,82,1944-11-25,London,SW2 3IE,United Kingdom,uk,widowed,2,retired director,SENIOR,retiree,retail_mass,1820.88,14387.84,742,conservative,2016-04-06
+C0000090,Laura,Duffy,F,51,1975-09-04,London,SW9 1RS,United Kingdom,uk,cohabiting,0,small business owner,PRO_PREMIUM,entrepreneur,private,11207.26,275294.38,756,aggressive,2016-09-21
+C0000091,Derek,Patel,M,39,1987-09-20,Glasgow,G13 6UZ,United Kingdom,uk,civil_partnership,1,partner,PRIVATE,high_earner,private,10131.23,262396.13,833,dynamic,2005-07-19
+C0000092,Marilyn,Connolly,F,36,1990-08-03,Sheffield,S15 9LN,United Kingdom,uk,married,2,senior manager,PREMIUM,manager,retail_mass,5848.68,31002.4,782,dynamic,2021-05-17
+C0000093,Gavin,Gray,M,33,1993-09-07,London,SW10 2JV,United Kingdom,uk,married,1,director,PREMIUM,manager,regional,3330.3,11369.71,753,dynamic,2011-05-28
+C0000094,Anne,Thompson,F,42,1984-05-01,London,SW1 5ZK,United Kingdom,uk,civil_partnership,2,managing director,PRIVATE,high_earner,private,8321.35,99526.88,801,dynamic,2021-09-11
+C0000095,Guy,Peacock,M,76,1950-03-15,London,SW9 2MK,United Kingdom,uk,divorced,2,pensioner,SENIOR,retiree,regional,1905.05,31095.58,738,conservative,2011-03-12
+C0000096,Justin,Harris,M,87,1939-11-19,Southampton,SO6 6NT,United Kingdom,uk,single,2,retired director,SENIOR,retiree,retail_mass,2213.35,24028.16,752,conservative,2003-10-02
+C0000097,Debra,Morris,F,39,1987-11-24,London,SW11 1XK,United Kingdom,uk,married,2,teacher,STANDARD,family,private,1596.0,16388.49,684,moderate,2013-09-14
+C0000098,Jamie,Martin,M,30,1996-09-01,Birmingham,B16 4JP,United Kingdom,uk,divorced,0,software developer,STANDARD,young_professional,young_neobank,2295.82,6389.87,688,moderate,2014-07-18
+C0000099,Bethany,Griffiths,F,48,1978-07-19,Manchester,M2 8AX,United Kingdom,uk,divorced,2,accountant,STANDARD,family,retail_mass,4576.92,31482.85,722,moderate,2002-04-12
+C0000100,Danielle,Harrison,F,33,1993-09-08,Cardiff,CF17 8RN,United Kingdom,uk,civil_partnership,1,freelance developer,PRO,freelancer,young_neobank,3044.7,8383.21,710,moderate,2011-07-07
