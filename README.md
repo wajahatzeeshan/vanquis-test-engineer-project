@@ -1,5 +1,5 @@
-Banking Data Quality & Test Automation Framework
-1. Project Overview
+# Banking Data Quality & Test Automation Framework
+## 1. Project Overview
 
 This project demonstrates a data quality and test automation framework for a synthetic UK banking dataset.
 
@@ -7,7 +7,7 @@ The framework uses Python, Pandas, Microsoft SQL Server and Pytest to validate b
 
 The source datasets are generated using the Synthetic Bank Dataset.
 
-2. Technology Stack
+## 2. Technology Stack
 Technology	Purpose
 Python	Validation and automation
 Pandas	CSV data inspection and profiling
@@ -16,8 +16,8 @@ SQL	Data quality and reconciliation queries
 PyODBC	Python-to-SQL Server connectivity
 Pytest	Automated testing
 Git / GitHub	Version control
-3. Project Structure
-text
+
+## 3. Project Structure
 vanquis-test-engineer-project/
 │
 ├── data/
@@ -50,7 +50,7 @@ vanquis-test-engineer-project/
 ├── README.md
 └── requirements.txt
 
-4. Dataset Description
+## 4. Dataset Description
 
 The project uses seven synthetic banking datasets:
 
@@ -62,7 +62,7 @@ Cards	Debit and credit card information
 Loans	Customer loan information
 Merchants	Merchant reference data
 Subscriptions	Recurring payment information
-5. Current Implementation
+## 5. Current Implementation
 Data Profiling
 
 Implemented using Pandas.
@@ -99,13 +99,13 @@ Account data tests.
 Transaction data tests.
 Database connectivity tests.
 Negative testing scenarios.
-6. Prerequisites
+## 6. Prerequisites
 Windows
 Python 3.10 or later
 Microsoft SQL Server
 SQL Server Management Studio (SSMS)
 Microsoft ODBC Driver 18 for SQL Server
-7. Installation
+## 7. Installation
 
 Clone the repository:
 
@@ -128,7 +128,7 @@ Install dependencies:
 bash
 pip install -r requirements.txt
 
-8. Database Configuration
+## 8. Database Configuration
 
 Create a SQL Server database named:
 
@@ -140,7 +140,7 @@ Configure the connection settings in python/db_connection.py to match your SQL S
 
 The current implementation uses Windows Trusted Authentication.
 
-9. Running the Project
+## 9. Running the Project
 Inspect source data
 bash
 python python/inspect_data.py
@@ -157,7 +157,7 @@ Run automated tests
 bash
 python -m pytest -v
 
-10. Future Enhancements
+## 10. Future Enhancements
 SQL-based data quality validation.
 Transaction balance reconciliation.
 Financial business-rule validation.
@@ -166,7 +166,7 @@ FX calculation validation.
 Automated test reporting.
 Data quality metrics and dashboards.
 Source-to-target reconciliation.
-11. Project Objective
+## 11. Project Objective
 
 The objective is to demonstrate practical data test engineering skills through automated validation of synthetic banking datasets.
 
