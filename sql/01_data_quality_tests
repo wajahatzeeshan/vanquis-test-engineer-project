@@ -1,0 +1,217 @@
+
+USE BankingTestDB;
+GO
+
+-- Clear previous test results before a fresh run
+TRUNCATE TABLE audit.test_results;
+GO
+
+/* TEST 1: Duplicate customer IDs */
+
+INSERT INTO audit.test_results
+(
+    test_name, test_category,
+    records_checked, defects_found, test_status
+)
+SELECT
+    'Duplicate Customer IDs',
+    'Uniqueness',
+    COUNT(*),
+    COALESCE(SUM(duplicate_count - 1), 0),
+    CASE WHEN COALESCE(SUM(duplicate_count - 1), 0) = 0
+         THEN 'PASS' ELSE 'FAIL' END
+FROM (
+    SELECT customer_id, COUNT(*) AS duplicate_count
+    FROM staging.customers_raw
+    GROUP BY customer_id
+    HAVING COUNT(*) > 1
+) d;
+
+
+/* TEST 2: Missing customer IDs */
+
+INSERT INTO audit.test_results
+(
+    test_name,
+    test_category,
+    records_checked,
+    defects_found,
+    test_status,
+    execution_date
+)
+SELECT
+    'Missing Customer IDs',
+    'Completeness',
+    COUNT(*),
+    COALESCE(SUM(CASE
+        WHEN customer_id IS NULL OR LTRIM(RTRIM(customer_id)) = ''
+        THEN 1 ELSE 0 END), 0),
+    CASE WHEN COALESCE(SUM(CASE
+        WHEN customer_id IS NULL OR LTRIM(RTRIM(customer_id)) = ''
+        THEN 1 ELSE 0 END), 0) = 0
+        THEN 'PASS' ELSE 'FAIL' END,
+    SYSDATETIME()
+FROM staging.customers_raw;
+
+
+/* TEST 3: Accounts without valid customers */
+
+INSERT INTO audit.test_results
+(
+    test_name,
+    test_category,
+    records_checked,
+    defects_found,
+    test_status,
+    execution_date
+)
+SELECT
+    'Accounts Without Valid Customers',
+    'Referential Integrity',
+    COUNT(*),
+    SUM(CASE WHEN c.customer_id IS NULL THEN 1 ELSE 0 END),
+    CASE WHEN SUM(CASE WHEN c.customer_id IS NULL
+                       THEN 1 ELSE 0 END) = 0
+         THEN 'PASS' ELSE 'FAIL' END,
+    SYSDATETIME()
+FROM staging.accounts_raw a
+LEFT JOIN staging.customers_raw c
+    ON a.customer_id = c.customer_id;
+
+
+/* TEST 4: Transactions without valid accounts */
+
+INSERT INTO audit.test_results
+(
+    test_name,
+    test_category,
+    records_checked,
+    defects_found,
+    test_status,
+    execution_date
+)
+SELECT
+    'Transactions Without Valid Accounts',
+    'Referential Integrity',
+    COUNT(*),
+    SUM(CASE WHEN a.account_id IS NULL THEN 1 ELSE 0 END),
+    CASE WHEN SUM(CASE WHEN a.account_id IS NULL
+                       THEN 1 ELSE 0 END) = 0
+         THEN 'PASS' ELSE 'FAIL' END,
+    SYSDATETIME()
+FROM staging.transactions_raw t
+LEFT JOIN staging.accounts_raw a
+    ON t.account_id = a.account_id;
+
+
+/* TEST 5: Transaction customer ownership */
+
+INSERT INTO audit.test_results
+(
+    test_name,
+    test_category,
+    records_checked,
+    defects_found,
+    test_status,
+    execution_date
+)
+SELECT
+    'Incorrect Transaction Customer Ownership',
+    'Referential Integrity',
+    COUNT(*),
+    SUM(CASE
+        WHEN a.account_id IS NOT NULL
+         AND t.customer_id <> a.customer_id
+        THEN 1 ELSE 0 END),
+    CASE WHEN SUM(CASE
+        WHEN a.account_id IS NOT NULL
+         AND t.customer_id <> a.customer_id
+        THEN 1 ELSE 0 END) = 0
+        THEN 'PASS' ELSE 'FAIL' END,
+    SYSDATETIME()
+FROM staging.transactions_raw t
+LEFT JOIN staging.accounts_raw a
+    ON t.account_id = a.account_id
+    AND (
+    t.customer_id IS NULL
+    OR a.customer_id IS NULL
+    OR t.customer_id <> a.customer_id
+);
+
+
+/* TEST 6: Cards without valid accounts */
+
+INSERT INTO audit.test_results
+(
+    test_name,
+    test_category,
+    records_checked,
+    defects_found,
+    test_status,
+    execution_date
+)
+SELECT
+    'Cards Without Valid Accounts',
+    'Referential Integrity',
+    COUNT(*),
+    SUM(CASE WHEN a.account_id IS NULL THEN 1 ELSE 0 END),
+    CASE WHEN SUM(CASE WHEN a.account_id IS NULL
+                       THEN 1 ELSE 0 END) = 0
+         THEN 'PASS' ELSE 'FAIL' END,
+    SYSDATETIME()
+FROM staging.cards_raw c
+LEFT JOIN staging.accounts_raw a
+    ON c.account_id = a.account_id;
+
+
+/* TEST 7: Loans without valid accounts */
+
+INSERT INTO audit.test_results
+(
+    test_name,
+    test_category,
+    records_checked,
+    defects_found,
+    test_status,
+    execution_date
+)
+SELECT
+    'Loans Without Valid Accounts',
+    'Referential Integrity',
+    COUNT(*),
+    SUM(CASE WHEN a.account_id IS NULL THEN 1 ELSE 0 END),
+    CASE WHEN SUM(CASE WHEN a.account_id IS NULL
+                       THEN 1 ELSE 0 END) = 0
+         THEN 'PASS' ELSE 'FAIL' END,
+    SYSDATETIME()
+FROM staging.loans_raw l
+LEFT JOIN staging.accounts_raw a
+    ON l.account_id = a.account_id;
+
+
+/* TEST 8: Duplicate transaction IDs */
+
+INSERT INTO audit.test_results
+(
+    test_name,
+    test_category,
+    records_checked,
+    defects_found,
+    test_status,
+    execution_date
+)
+SELECT
+    'Duplicate Transaction IDs',
+    'Uniqueness',
+    COUNT(*),
+    COALESCE(SUM(duplicate_count - 1), 0),
+    CASE WHEN COALESCE(SUM(duplicate_count - 1), 0) = 0
+         THEN 'PASS' ELSE 'FAIL' END,
+    SYSDATETIME()
+FROM (
+    SELECT transaction_id, COUNT(*) AS duplicate_count
+    FROM staging.transactions_raw
+    GROUP BY transaction_id
+    HAVING COUNT(*) > 1
+) d;
+GO
