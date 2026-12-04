@@ -5,18 +5,18 @@ from pathlib import Path
 # Location of banking data
 DATA_FOLDER = Path("data/source")
 
-# Files to inspect
-files = [
-    "customers.csv",
-    "accounts.csv",
-    "transactions.csv",
-    "cards.csv",
-    "loans.csv",
-    "merchants.csv",
-    "subscriptions.csv",
-]
+# Dataset and business key mapping
+files = {
+    "customers.csv": "customer_id",
+    "accounts.csv": "account_id",
+    "transactions.csv": "transaction_id",
+    "cards.csv": "card_id",
+    "loans.csv": "loan_id",
+    "merchants.csv": "merchant_id",
+    "subscriptions.csv": "subscription_id",
+}
 
-for filename in files:
+for filename, business_key in files.items():
 
     file_path = DATA_FOLDER / filename
 
@@ -40,8 +40,26 @@ for filename in files:
     print("\nMissing values:")
     print(df.isnull().sum())
 
-    # Duplicate records
+    # Duplicate complete records
     print("\nDuplicate records:", df.duplicated().sum())
+
+    # Business key validation
+    if business_key in df.columns:
+
+        duplicates = df[
+            df[business_key].duplicated(keep=False)
+        ]
+
+        print(
+            f"Duplicate {business_key}:",
+            len(duplicates)
+        )
+
+        if not duplicates.empty:
+            print(duplicates[[business_key]])
+
+    else:
+        print(f"WARNING: {business_key} column not found!")
 
     # First five records
     print("\nSample records:")
