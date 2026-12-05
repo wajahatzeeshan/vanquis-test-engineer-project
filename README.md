@@ -38,7 +38,7 @@ vanquis-test-engineer-project/
 │   └── validate_data.py
 │
 ├── sql/
-|   └── 01_data_quality_tests.sql
+|   ├── 01_data_quality_tests
 │   └── validation_queries.sql
 │
 ├── tests/
