@@ -66,7 +66,7 @@ Merchants	Merchant reference data
 Subscriptions	Recurring payment information
 
 ## 5. Current Implementation
-Data Profiling
+### 5.1 Data Profiling
 
 Implemented using Pandas.
 
@@ -76,7 +76,7 @@ Column identification.
 Missing value detection.
 Duplicate record detection.
 Duplicate business key detection.
-Data Quality Validation
+### 5.2 Data Quality Validation
 
 Implemented in python/validate_data.py.
 
@@ -86,14 +86,14 @@ Duplicate primary key detection.
 Foreign key validation.
 Orphan record detection.
 Customer/account relationship consistency.
-Database Connectivity
+### 5.3 Database Connectivity
 
 Implemented using PyODBC.
 
 SQL Server connectivity.
 Windows trusted authentication.
 Database connection verification.
-Automated Testing
+### 5.4 Automated Testing
 
 Implemented using Pytest.
 
@@ -111,54 +111,48 @@ SQL Server Management Studio (SSMS)
 Microsoft ODBC Driver 18 for SQL Server
 
 ## 7. Installation
-
-Clone the repository:
-
+### 7.1 Clone the Repository
 bash
 git clone git@github.com:wajahatzeeshan/vanquis-test-engineer-project.git
-
 cd vanquis-test-engineer-project
 
-
-Create a virtual environment:
-
-bash
+### 7.2 Create a Virtual Environment
+powershell
 python -m venv .venv
-
 .venv\Scripts\activate
 
-
-Install dependencies:
-
+### 7.3 Install Dependencies
 bash
 pip install -r requirements.txt
 
 ## 8. Database Configuration
+### 8.1 Create the Database
 
-Create a SQL Server database named:
+Execute the following SQL in SQL Server Management Studio:
 
 sql
 CREATE DATABASE BankingTestDB;
 
+### 8.2 Configure Database Connection
 
 Configure the connection settings in python/db_connection.py to match your SQL Server instance.
 
 The current implementation uses Windows Trusted Authentication.
 
 ## 9. Running the Project
-Inspect source data
+### 9.1 Inspect Source Data
 bash
 python python/inspect_data.py
 
-Run data quality validation
+### 9.2 Run Data Quality Validation
 bash
 python python/validate_data.py
 
-Verify database connectivity
+### 9.3 Verify Database Connectivity
 bash
 python python/db_connection.py
 
-Run automated tests
+### 9.4 Run Automated Tests
 bash
 python -m pytest -v
 
