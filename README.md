@@ -32,7 +32,7 @@ vanquis-test-engineer-project/
 │       ├── merchants.csv
 │       └── subscriptions.csv
 │
-├── python/│
+├── python/
 │   ├── db_connection.py
 │   ├── inspect_data.py
 │   └── validate_data.py
