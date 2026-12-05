@@ -19,7 +19,7 @@ Pytest	Automated testing
 Git / GitHub	Version control
 
 ## 3. Project Structure
-
+```
 vanquis-test-engineer-project/
 │
 ├── data/
@@ -51,6 +51,7 @@ vanquis-test-engineer-project/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+```
 
 ## 4. Dataset Description
 
